@@ -1,156 +1,56 @@
 {
- "updatedAt": "2026-11-29T18:54:32.378Z",
- "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
+ "updatedAt": "2026-11-30T01:11:14.301Z",
+ "source": "JTBC 이슈피드",
  "items": [
   {
-   "title": "경제뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15enl0YUNVekRybzhFMEdmQXVHaElzNVNqanhMUFZlQzR4a3hFTXI2aVpXMVJpeFZMTnhWU2Y1X1M5aTNRaDFpMGVtVmdCZjZBWWc?oc=5",
-   "date": "2026-11-29T17:09:52.000Z"
+   "title": "코스피 116% 폭등 뒤 '급추락'…역대급 붕괴? 블룸버그도 깜짝",
+   "link": "https://news.jtbc.co.kr/article/NB12330438",
+   "date": "2026-11-30T00:46:25.000Z"
   },
   {
-   "title": "11월 29일 (일) 뉴스룸 다시보기",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MSUhRNW5CdEpybklJWHBONzF5UHM1bndQXzA0YVVSVHExRXVfaWtxMlphMVlPdkhCaTBMdm84N2d1MjM5czc2YklYTmwxbUtVU2c?oc=5",
-   "date": "2026-11-29T11:33:17.000Z"
+   "title": "한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출",
+   "link": "https://news.jtbc.co.kr/article/NB12330437",
+   "date": "2026-11-30T00:45:24.000Z"
   },
   {
-   "title": "이겼지만 웃을 수 없다…‘추성훈 사커킥’에 리벤 심각 부상",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfcFBrWHhJdHNHOVpjTEhWeXh0Yng0Ty1LUHZsemtMLXNoTUVjamprZW1zUTE5dEZxMXVKNnJBVVByY0pWd3lBd0FidFNycF9lUUhudA?oc=5",
-   "date": "2026-11-29T10:40:00.000Z"
+   "title": "윤석열 항소심·김건희 상고심…이번 주 나란히 선고",
+   "link": "https://news.jtbc.co.kr/article/NB12330408",
+   "date": "2026-11-29T23:56:49.000Z"
   },
   {
-   "title": "장우진마저 ‘이게 되네?’…대역전승 이끈 주문은 \"그냥 해\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtNXE1b1czQWtEQ1ZFWktvRHhZUE5JQzVkbkVEcV9TZmJ0eEc2VVlIT2MweXFKYV9mZEVDZm53SmJIbzZxVW9Cb3FaYTBlQUtrNloyNw?oc=5",
-   "date": "2026-11-29T10:39:00.000Z"
+   "title": "의회 출석 줄줄이 앞둔 젠슨 황…트럼프까지 불똥 튀나",
+   "link": "https://news.jtbc.co.kr/article/NB12330409",
+   "date": "2026-11-29T23:47:10.000Z"
   },
   {
-   "title": "‘탈락 위기’ LA 구한 멀티골…손흥민 \"정말, 정말 기쁩니다\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRLWFacG1uUC1hNXp4QjZUUHM2WkxBRlZKbG5XeG1aZVFYSjltb0lWTXlYV2FtSlUzdHZCeGhzQWE0ZmpYdXZHMU43dUV3emVzck1qbA?oc=5",
-   "date": "2026-11-29T10:35:00.000Z"
+   "title": "아내와 이혼하더니 장모와 혼인신고…우크라 남성들, 왜?",
+   "link": "https://news.jtbc.co.kr/article/NB12330426",
+   "date": "2026-11-29T23:21:16.000Z"
   },
   {
-   "title": "이가혁 라이브",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPby1qa0VfMXo4X3BRMXNFb2FDTDMzazlsLVdHbUV3UUMxNWMtYUdiSXE0MGc2RkdSakJZN25CQ3VlSGtPaXlCUw?oc=5",
-   "date": "2026-11-29T10:34:16.000Z"
+   "title": "끝내 음악방송 1위한 AI 노래…저작권 논쟁 본격화 [소셜픽]",
+   "link": "https://news.jtbc.co.kr/article/NB12330411",
+   "date": "2026-11-29T23:20:42.000Z"
   },
   {
-   "title": "사건반장 | JTBC",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZN3RHRFA1YlR2WXpLaDdiSWRKMWxWVGhpdS03Q25NSlFvRm1PbjRCejNvZjI2R2VjbDVIU1pWYjVnOXVCeUZSdw?oc=5",
-   "date": "2026-11-29T10:27:58.000Z"
+   "title": "김정은 방중 임박했나…단둥 곳곳서 포착된 움직임",
+   "link": "https://news.jtbc.co.kr/article/NB12330413",
+   "date": "2026-11-29T23:02:23.000Z"
   },
   {
-   "title": "‘쌀 무한변신’에 입이 떡…MZ도 반한 K-라이스페스타",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03ZmhyVWkwYzZFN0VPeEUwY2lHRWxRcHpLSXVqOVlCZGlKZncyRmhLdWE5Uno4WGkyQnotNzEweGk0LXlpNzlBQXJYQWNTSWdtUktRNQ?oc=5",
-   "date": "2026-11-29T10:18:00.000Z"
+   "title": "이 대통령 \"집값 급락 땐 공공매입…피해 총량 줄이는 게 사명\"",
+   "link": "https://news.jtbc.co.kr/article/NB12330415",
+   "date": "2026-11-29T22:51:56.000Z"
   },
   {
-   "title": "꾸준히 사랑받는 ‘케데헌’ 주역들…뉴욕 퍼레이드 달궜다",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Ra0pqTWpTUVRUUC1HQTRRT283dm9qTGprRXFNSGNnZFFHSHI5bWFKbldWTlE2bV9faGxDYmhMQ0Q0YWpuVDZDcDBCa19kd1FyOTBUaA?oc=5",
-   "date": "2026-11-29T10:15:00.000Z"
-  },
-  {
-   "title": "젠슨 황, 미 의회 청문회 선다…'안보 위협했나' 집중 추궁",
-   "link": "https://news.jtbc.co.kr/article/NB12330385",
-   "date": "2026-11-29T10:14:08.000Z"
-  },
-  {
-   "title": "[현장 줌인] 삼풍백화점 참사 31년…노을공원 추모 조형물에 주민 반발",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DSjA2R203UUJIX21FbGkwcXBLY0J1QU5vUk5iRWxvUi1vWTBwV0JMdzgzSkhWQjFibWx3OFdmV042bkJIZ3lzRS1iWU9lRWRkZVg0Vw?oc=5",
-   "date": "2026-11-29T10:12:00.000Z"
-  },
-  {
-   "title": "\"현암과 관계 없다\"면서 명함엔 버젓이…입수한 녹취록엔",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ITlRvWi11dGtUMmQ4alVHU0phTlRCTDQ5VnVVUXV2eGVzTWJtTDQ2ODhPX0V4SFZBZE9XRUg2TEplNDFWY1VpeDRNWndHQkY3TWdMcQ?oc=5",
-   "date": "2026-11-29T10:09:00.000Z"
+   "title": "여야 신경전 속 법관대표회의…'조희대 탄핵' 입장 주목",
+   "link": "https://news.jtbc.co.kr/article/NB12330416",
+   "date": "2026-11-29T22:49:18.000Z"
   },
   {
    "title": "경찰, 고 이진우 휴대전화 포렌식…'공범·AI 흔적' 추적",
    "link": "https://news.jtbc.co.kr/article/NB12330391",
    "date": "2026-11-29T10:07:57.000Z"
-  },
-  {
-   "title": "\"또 제명하면 된다\"던 장동혁에 반격…한동훈 결국 법적 대응",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mcW5TUklOdTFPVE9XWUJqLXFEbHFoSkRVZXBoWDRZTVBiSUlZZnhsV0EyOWxtYlZwRHhydmgydllDRWFfQTdKcWhpb2pERUFfMGRQUQ?oc=5",
-   "date": "2026-11-29T10:02:00.000Z"
-  },
-  {
-   "title": "조희대 탄핵 분수령 될 전국법관회의…여야 앞다퉈 '호소전'",
-   "link": "https://news.jtbc.co.kr/article/NB12330393",
-   "date": "2026-11-29T10:01:12.000Z"
-  },
-  {
-   "title": "경비원·주민까지 구조 나섰지만…대치동 아파트 화재 참변",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tMk03SzFZYV9jUHRHMjM0ZnJERFBtWDh2WV96ZllCMTNDVUN3QWlrYW9pT2tCWDZDOFpscXR3RDBLS1NvQ0dxcFBlby10cVpTRjA4Rg?oc=5",
-   "date": "2026-11-29T09:59:00.000Z"
-  },
-  {
-   "title": "증안펀드 '20조 원'대로 확대되나…머리 맞댄 금융권",
-   "link": "https://news.jtbc.co.kr/article/NB12330380",
-   "date": "2026-11-29T09:44:47.000Z"
-  },
-  {
-   "title": "김정은 '방중 임박' 정황 속속…\"회담 열리든 안 열리든 대비\"",
-   "link": "https://news.jtbc.co.kr/article/NB12330387",
-   "date": "2026-11-29T09:41:28.000Z"
-  },
-  {
-   "title": "\"권한 행사하고 책임질 것\"…‘조작기소 특검’ 직접 임명 시사",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xUHpiRDEwQzZLcjBxUTROVjh5cmVWVVBYZVVNV3BRU05uZ25zZ19zcDhhN3hMTlhwMVl3SnBEY1lmeWtic3RpNk9DN3lVQzJSM25KQQ?oc=5",
-   "date": "2026-11-29T09:39:00.000Z"
-  },
-  {
-   "title": "이 대통령 \"부동산 폭탄 돌리기\"…급락 대비 공공매입 검토",
-   "link": "https://news.jtbc.co.kr/article/NB12330396",
-   "date": "2026-11-29T09:37:44.000Z"
-  },
-  {
-   "title": "이 대통령 \"김정은 방중 가능성 있으나 확정 아니다…모든 상황에 대비\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05dHNzckdDRDFXaU9LcnZiVC1pNkdjYXR3WUlEV1Qxb1pnOFhLVkdUbURya21PbmQ0MHQ3aUlfOENxU010Rm1sOXFjNS1zVm9YVjhyeg?oc=5",
-   "date": "2026-11-29T09:29:00.000Z"
-  },
-  {
-   "title": "새벽 대치동 아파트 화재…70대 부부 숨지고 두 아들 부상",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94aUZlcm1QeDlCMWp4OTJDOHJJdGpqNzJJYzVVWEdWNGpaOFJzdmNxbDIyWnA0WGgzT1gtUzI4aWFRc1d3MVpiSDBaUVpqOFBoVXBWUg?oc=5",
-   "date": "2026-11-29T08:08:00.000Z"
-  },
-  {
-   "title": "이 대통령 \"핵심 지역 집값 수십억씩 떨어져\"…폭락 대비 공공 매입 검토",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vZnA1dXgyWlJMUS16MWRhOVItNU0tUkNXNmJjczZZbjljTWhraVRaNVlSZ0pkX295NzhMTXVBLTFPZFIxd2w1NjBIMTdhSFhRZW5OVA?oc=5",
-   "date": "2026-11-29T07:52:00.000Z"
-  },
-  {
-   "title": "단둥 호텔 예약 중단·철로 주변 가림막…김정은 방중 임박 정황 속속 포착",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Mb2dDdlVTN3Y2djZWcmRiWWNxUVprMHQxd2NVR09sc0pRNXRSSGNhaEdsdTIyajM5Znl3enFXM0VvOW94cXJoeVRTVjNkWFN1WENjdw?oc=5",
-   "date": "2026-11-29T07:25:00.000Z"
-  },
-  {
-   "title": "기름값 잡으려다 되레 소비자 부담?…석유 최고가격제 단계적 폐지론 부상",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HaVQ2LU5LMzZzbElJZkhMUTNpdG9xV1FDQ1c0XzY2b2dnam8tVnhyVHF2RW9CWlotUDBNR1k4NkVrUWc1d2JuazNkUUhwNzhJQjdXQg?oc=5",
-   "date": "2026-11-29T07:16:19.000Z"
-  },
-  {
-   "title": "‘15분 만에 두 골’ 손흥민 \"LAFC 구했다\"…경기 최우수 선수 선정, 이제 3차전으로",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZYVdsaWJwV3Z1T0dOUlY4MlYxeXFTWTV5NDdFenhwUjJrSmkxWG9Bbl9OMHNsa3hOU1pVcnB0b3JHdGxZNWxrSkE2M3RwRG5lYnd5Mw?oc=5",
-   "date": "2026-11-29T06:36:00.000Z"
-  },
-  {
-   "title": "이 대통령, 이용철 법무부 장관 임명 재가…국힘 \"공소 취소 시도 규탄\"",
-   "link": "https://news.jtbc.co.kr/article/NB12330373",
-   "date": "2026-11-29T06:34:03.000Z"
-  },
-  {
-   "title": "김지윤 기자",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvd3lWLThVY2ZpRDJpUFZnUDhhS1B0X2RJTGl3SkJjQVJ4NGFuZXRFOXhHTU5oS3FoX2htcHh6XzRfWWU0ZDdmeG5hQVpPdHM?oc=5",
-   "date": "2026-11-29T06:18:34.000Z"
-  },
-  {
-   "title": "한동훈, 국힘 제명 처분에 법적 대응…\"무효 소송·가처분 신청할 것\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVkJ4OXlwWGVkeDB4ajhEbGwtaFVUcXVSaUVhMEd2cEhYajFDNjNrUGhPM2lWRkxZb3lzOE5yejJlV1NTRVVhUWJhVnNTY0F4QTFWWg?oc=5",
-   "date": "2026-11-29T05:24:00.000Z"
-  },
-  {
-   "title": "한은 \"반도체 호황에 576조원 추가 창출…내년부터 내수 뒷받침\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YQTBsTGo4TzRJVmRSR09jcUNQSGpqSmZNdTdSVk82SC1YN3Y3VUF3bjRvejZHd2U0bzg1RmlOaGVGbktnZWNfcml6ck5FYjYtU0lJVg?oc=5",
-   "date": "2026-11-29T04:48:00.000Z"
   }
  ]
 }
