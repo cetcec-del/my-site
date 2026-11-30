@@ -1,56 +1,156 @@
 {
- "updatedAt": "2026-11-30T01:11:14.301Z",
- "source": "JTBC 이슈피드",
+ "updatedAt": "2026-11-30T09:57:57.659Z",
+ "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
   {
-   "title": "코스피 116% 폭등 뒤 '급추락'…역대급 붕괴? 블룸버그도 깜짝",
-   "link": "https://news.jtbc.co.kr/article/NB12330438",
-   "date": "2026-11-30T00:46:25.000Z"
+   "title": "[세모경] 강남3구 집값 '주춤' 전월세는 '불안'…엇갈린 부동산 시장",
+   "link": "https://news.jtbc.co.kr/article/NB12330539",
+   "date": "2026-11-30T09:31:01.000Z"
   },
   {
-   "title": "한국거래소 상장공시시스템 뚫렸다…138명 이름 등 개인정보 유출",
-   "link": "https://news.jtbc.co.kr/article/NB12330437",
-   "date": "2026-11-30T00:45:24.000Z"
+   "title": "[속보] 재경위, 1주택 종부세 공제 ‘실거주 차등’ 정부안 의결",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GekRQcVJEU2ZoUW1rcmFnOE54S1FJb2pZZ2lzU1U5QTB4T20zWW1xc01XU09ycnYwRE42MlFDM2ZpSTZqdjdiSzhxT3g0aGdhVkZzdQ?oc=5",
+   "date": "2026-11-30T09:25:00.000Z"
   },
   {
-   "title": "윤석열 항소심·김건희 상고심…이번 주 나란히 선고",
-   "link": "https://news.jtbc.co.kr/article/NB12330408",
-   "date": "2026-11-29T23:56:49.000Z"
+   "title": "[맞수토론] 한동훈 \"조작 제명 바로잡겠다\"…장동혁 \"복당해도 다시 징계\"",
+   "link": "https://news.jtbc.co.kr/article/NB12330540",
+   "date": "2026-11-30T09:15:53.000Z"
   },
   {
-   "title": "의회 출석 줄줄이 앞둔 젠슨 황…트럼프까지 불똥 튀나",
-   "link": "https://news.jtbc.co.kr/article/NB12330409",
-   "date": "2026-11-29T23:47:10.000Z"
+   "title": "[맞수토론] 최민희 '당원권 2년 정지' 후폭풍…민주당 계파 갈등 격화",
+   "link": "https://news.jtbc.co.kr/article/NB12330541",
+   "date": "2026-11-30T09:10:28.000Z"
   },
   {
-   "title": "아내와 이혼하더니 장모와 혼인신고…우크라 남성들, 왜?",
-   "link": "https://news.jtbc.co.kr/article/NB12330426",
-   "date": "2026-11-29T23:21:16.000Z"
+   "title": "‘당원권 2년 정지’ 최민희 \"정치적 사형선고\" 재심 기각 시 법적 대응｜다시보기｜장르만 여의도",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2cGtSN2toRUNTNmp3UEIzNlVsZXFLSHU0SGRzV2I4NW45d0xkWGJuU2tCMjRXTDlwX3ZRRHFYbXRKWGhHUExPZk5yUkJieWZTTlE?oc=5",
+   "date": "2026-11-30T08:56:02.000Z"
   },
   {
-   "title": "끝내 음악방송 1위한 AI 노래…저작권 논쟁 본격화 [소셜픽]",
-   "link": "https://news.jtbc.co.kr/article/NB12330411",
-   "date": "2026-11-29T23:20:42.000Z"
+   "title": "[인터뷰] G20 앞두고 북·중 정상회담…'대미 메시지' 조율할까",
+   "link": "https://news.jtbc.co.kr/article/NB12330543",
+   "date": "2026-11-30T08:50:32.000Z"
   },
   {
-   "title": "김정은 방중 임박했나…단둥 곳곳서 포착된 움직임",
-   "link": "https://news.jtbc.co.kr/article/NB12330413",
-   "date": "2026-11-29T23:02:23.000Z"
+   "title": "국정원 \"김정은 오늘 오후 평양 출발…단둥 경유 뒤 12월 3일 복귀\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmMVZmRTZmQ2Z6S1R1MFFpelJadUV5YzJsOHVoMUpscTZueUtQdElwLVVRQUczUVZZc3FfWlh2VjhIdHpaVVQ3MWxGRjlFLWlsWWl6eA?oc=5",
+   "date": "2026-11-30T08:35:00.000Z"
   },
   {
-   "title": "이 대통령 \"집값 급락 땐 공공매입…피해 총량 줄이는 게 사명\"",
-   "link": "https://news.jtbc.co.kr/article/NB12330415",
-   "date": "2026-11-29T22:51:56.000Z"
+   "title": "이가혁 라이브",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03T3V2UGpSRnp6dkU0V2Rzc1VEN0FBRGh2WlVFT3pfNUp3SVl0amstMEJMcmVwbkNtYjU2RkhZbjRjSHRZbGFzRQ?oc=5",
+   "date": "2026-11-30T08:05:27.000Z"
   },
   {
-   "title": "여야 신경전 속 법관대표회의…'조희대 탄핵' 입장 주목",
-   "link": "https://news.jtbc.co.kr/article/NB12330416",
-   "date": "2026-11-29T22:49:18.000Z"
+   "title": "장동혁 “지지율 꼬라박아 돈 뿌리고 싶은 모양”...김민석 \"원칙적 고민에 참여해달라\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CeE4weTZWSXhZYUl2eXNKSUJJMV9UWFdJNFlYUGdMQ0k3ZlhGeGR1Y0lFY0FOaWhHYXBYMURWUF9xay1DVXdUcTJSWDhJWDdGYjZTWA?oc=5",
+   "date": "2026-11-30T07:52:00.000Z"
   },
   {
-   "title": "경찰, 고 이진우 휴대전화 포렌식…'공범·AI 흔적' 추적",
-   "link": "https://news.jtbc.co.kr/article/NB12330391",
-   "date": "2026-11-29T10:07:57.000Z"
+   "title": "‘대법원장 탄핵’ 관련 의견 표명키로…재석 109명 중 94명 찬성",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CcV9sckx6YmRWMVZZcHBKUjhKaTE2MGhwckhzM0lfVGVEc2Jxd0szVFVTV0ZSUnhJVEprMUZaRW12c21YaG1wZnh2V3IxOXVodDZzSA?oc=5",
+   "date": "2026-11-30T07:34:07.000Z"
+  },
+  {
+   "title": "규모 9.0 난카이 대지진 대비한다…국외 지진 조기경보 시행",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBVVBzLTNhYjVaTVoxS21WellzWkl6NG5CVmI2RU43ZTU0S09IcFZDUldPcTg4OVd2OWFNQ2w2V3d1RmVmdmczOXlIMHRFYmhnaHB1cg?oc=5",
+   "date": "2026-11-30T07:26:00.000Z"
+  },
+  {
+   "title": "호르무즈 이어 홍해까지 타격전…후티 \"사우디 핵심 무역항 공격\"",
+   "link": "https://news.jtbc.co.kr/article/NB12330525",
+   "date": "2026-11-30T07:10:00.000Z"
+  },
+  {
+   "title": "\"아내 전화 끊은 후 방에 데려가 성적 요구\"…제자가 전한 ‘그날 밤’ 남경주",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yaDNfWXE3MklnaEh1a1p6RFdVbV8yR1RWTWc0M3lMUldfYmxzRkktUnBlUnRUSVhVT1hzRTg4c3BqOXluTk93MV81dmdwemxNb2tUUw?oc=5",
+   "date": "2026-11-30T06:52:00.000Z"
+  },
+  {
+   "title": "\"대한민국 법치 침몰하고 있어\"…개혁신당 이기인, 조희대 탄핵 반대 무기한 단식 돌입",
+   "link": "https://news.jtbc.co.kr/article/NB12330521",
+   "date": "2026-11-30T06:45:49.000Z"
+  },
+  {
+   "title": "[단독]중학교 ‘흉기 난동’ 가해자, 등교 전부터 교내 CCTV에 찍혔다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CdmJicWpHZnBRcmlXUW5qak04Sk9KU3lMWHhOYk84OWxwUHZLc05QdV9IUmhBVm4zLTFodFY3NHQ0U1R6RGJORTFzZjlmekFZcGNZNA?oc=5",
+   "date": "2026-11-30T06:45:34.000Z"
+  },
+  {
+   "title": "정대철 헌정회장 \"조작 기소 특검·대법원장 탄핵 걷어 올리고 ‘대통령 끝나고 재판받겠다’ 하면 얼마나 멋지겠나\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QZHBOYWhnXzNQOC1lcjVqUFpBVmVxSm13ZERQTGpEX0NIb1RDX0haWkRBSmxVRUFjV25RdUFTUjdKV3JpTnkzOVZQTGhCdFdtZjVFXw?oc=5",
+   "date": "2026-11-30T06:45:30.000Z"
+  },
+  {
+   "title": "코스피 6.2% 급등한 5221.17 마감…코스닥도 3.8% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YZ2RSOEdpcG9vM3AtX2cweF9EOWZodkVmWVZNbGlZeTJUZG5wY0pKZGZKaDNsMnQ4cXZ0T0g0aUl2WG5tX19iamNsTTd6c0oyQXNxcg?oc=5",
+   "date": "2026-11-30T06:37:00.000Z"
+  },
+  {
+   "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…‘언론사 단전·단수’ 허석곤 무죄",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TSW5sYUJRM0RETUVTWlhMOElmS0ZjWkZJVkd0WXcxdTh6WTdQUUdhcHQ3TEVFN0xscnJRS0FLZXZ1ZllGRUpvc2xpcUxuSmpmUmxWeQ?oc=5",
+   "date": "2026-11-30T06:22:00.000Z"
+  },
+  {
+   "title": "\"역겨운 일\" 셀틱 감독 분노한 이유…30대 남성 관중, 셀틱 양현준 향해 ‘눈찢기’",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnM2ZuMHlYRnB2MlUycWYwa3laUHhtUFAtQjVHMHg3MjNpdTBQNm11a3dHdmhVSHJtQmYxMXVYRDlZUG9ubTV2ZHlPM0tSZ256TzRiYg?oc=5",
+   "date": "2026-11-30T06:18:00.000Z"
+  },
+  {
+   "title": "전파탐지기까지 동원한 임용시험…부정행위 13건, AI 커닝은?",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40U2tiWVFaMVNPWFljSm5fdVBSS3V4UTM1dWw5VHlLTDJVT0VJakw2SERURFRLN00xQWlpZjFFd0l2VXJuX3lrV3RtekxpY2pYVms4ZA?oc=5",
+   "date": "2026-11-30T05:39:00.000Z"
+  },
+  {
+   "title": "\"세금 더 걷혔으니 돌려주자\"…김민석 ‘K-보너스’ 꺼냈다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBldWdOTUFqRHhOaV9DcDU3NEE1b0NYRWFaZE5XQU5paGVLV1MtU0FGcHdaZnlZaTAzVVJQU0RZMjlaVFp0MjBFdEpVRXdEc01mNkQ3Sg?oc=5",
+   "date": "2026-11-30T05:17:00.000Z"
+  },
+  {
+   "title": "리트 만점자 고려대 입학 수능시험지는 폐기…세무사 '가짜 수석' 오늘 공소청 면담",
+   "link": "https://news.jtbc.co.kr/article/NB12330497",
+   "date": "2026-11-30T05:07:04.000Z"
+  },
+  {
+   "title": "안 열리던 김치통이 ‘뿅!’ 집단지성이 해냈다~",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NRTRlUWRYNkgwYjQzWkV2eXdqd0dFZE50TUNwUVYteVo4RXdhZy1ZRmtiRERhODRGU294eUtxWDFjQmZKVzl4cFRfbGdkTjZOMVhV?oc=5",
+   "date": "2026-11-30T05:05:03.000Z"
+  },
+  {
+   "title": "1인 미용실에 쉬었다 갈게? \"안 돼요\" 하자 \"꼬꼽한 X\"",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4WXA5MzE2WFJOQ24tbXQ3dlpWc3dZcDZub3MxS3dEaFZiZlEwWUI5WDBYdVJzTjhuYzFGYmNiYmdqMHZfQmJ3elJXZG5yRXVOYkdR?oc=5",
+   "date": "2026-11-30T05:05:03.000Z"
+  },
+  {
+   "title": "아스널·맨시티 명승부에 얼룩 만든 논란의 ‘핸드볼’ 반칙",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGcUllRk9TYUpxSC1DZzlKZU04TGViMHFvV1FVMWpReWFuSks4cmtBdHVkZVBHYUhGY2FMelFoaElyYlBBbHpJa2VJMVlwSE1IcGdv?oc=5",
+   "date": "2026-11-30T05:05:03.000Z"
+  },
+  {
+   "title": "박스만 덩그러니? 사라진 카트, CCTV 돌려 보니…",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tbF9SSnVTbi1BQjl1a0tKQm1GWXVxc09CNUpoQ2VMWHVBZXkwRWpacHZ3N3hCTl83MTU4RXBVOFVXTUhGN1VrVGVmTHJDYklJRW5F?oc=5",
+   "date": "2026-11-30T05:05:03.000Z"
+  },
+  {
+   "title": "이번엔 ‘협박·스토킹’ 혐의…또 수갑 찬 남경필 아들",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KalpwS0NIS3IwTFhtV1BnYkNOY2JuZGs2WE9LaUdKSFFrVW1zenFTRjhsVzZoSnU2NEl3NXNOUHY0UDZBWl8tUm1RYXpyNW5xX2tn?oc=5",
+   "date": "2026-11-30T05:05:03.000Z"
+  },
+  {
+   "title": "싸다고 일본까지 갔는데…결국 문 닫은 ‘스시자로’",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Hd21DdldKQXdUZjBpVHNUMW5RYVRJTDhrN0s0RjRqZDRwOGVyeENqWVpTVnpTVlVnZFNEaWdYZURjZ3RwQ2JsXzhMZnlMSWxnaUJ3?oc=5",
+   "date": "2026-11-30T05:05:03.000Z"
+  },
+  {
+   "title": "끝내 음악방송 1위한 AI 노래…저작권 논쟁 본격화",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvbEFlMkpybFZuU19USzNLaktJMHdET2l2ZTJIQXBaR25BSWNwLTd1dUZNXzBPRFZtUHJqTTNYM3NadkhZZHBjTXZhVUVlblBuYjVV?oc=5",
+   "date": "2026-11-30T05:05:03.000Z"
+  },
+  {
+   "title": "이용철 새 법무장관 \"새 형사사법체계, 절대 권한 오남용 극복 위한 반성\"",
+   "link": "https://news.jtbc.co.kr/article/NB12330495",
+   "date": "2026-11-30T04:54:46.000Z"
   }
  ]
 }
