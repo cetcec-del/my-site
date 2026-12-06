@@ -1,7 +1,42 @@
 {
- "updatedAt": "2026-12-05T22:43:50.023Z",
+ "updatedAt": "2026-12-06T03:33:44.747Z",
  "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
+  {
+   "title": "비트코인 반토막 ‘충격’…4만달러선까지 떨어졌다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54UW5RdVExRWVvZUl0T3dYQ1hONzI2NzgwQVFzMWZjWWdpTUluSmpDWU1yQmc1RkhtTEN1aExnaFBiYWtlZ1ZTWUFjblJzTkhhUlVISA?oc=5",
+   "date": "2026-12-06T03:04:00.000Z"
+  },
+  {
+   "title": "호르무즈서 추락한 미 전투기…'아군 오인사격' 가능성",
+   "link": "https://news.jtbc.co.kr/article/NB12331558",
+   "date": "2026-12-06T03:02:24.000Z"
+  },
+  {
+   "title": "'깃발' 든 정청래 \"민주당, 당대표 1인 중심 정당 아냐\"",
+   "link": "https://news.jtbc.co.kr/article/NB12331565",
+   "date": "2026-12-06T03:00:18.000Z"
+  },
+  {
+   "title": "이 시각 뉴스룸",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrNk5jWFY5WFBfU3BmU1cyTWNIS0NZaGlWVWZKNFpLMHFjOElTbEZvMnBQWFNoODNGLVEyMVFJTzVLQWFGbWZxRQ?oc=5",
+   "date": "2026-12-06T02:47:54.000Z"
+  },
+  {
+   "title": "비트코인 4만 달러 위협…AI·양자컴퓨터 암호 무력화 공포",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JbkpkQmVhNDdaX08zZ3RhS1lNclM0eTJUdC15TVZHY29TaEw2c3h1c1lvcjM3dUd5eWtFcmZYLWMyWXRLR0daTTFmYS1ZZXBVZTlFSw?oc=5",
+   "date": "2026-12-06T00:57:00.000Z"
+  },
+  {
+   "title": "라이브",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE03TXQ4WDFXZlpkQmswZ1lyUnRJRDdsSUJ1R0FOODZUNnJBOU5MaW9VdEZoTEc2ZUgzZnN3XzNqUGhqZw?oc=5",
+   "date": "2026-12-05T23:48:51.000Z"
+  },
+  {
+   "title": "전북 임실서 구슬만한 우박...부산서 강풍에 간판 추락해 행인 부상",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EVnRlWXYzU19wWGRmQWM1Yl8xaGdrb0JVYkN3LVFTZ0FRQ2VRRW93X0V3S0JZdkNfcEJhclNuMVZLZFRuVDN4eU05OVp4MF9lNldLVQ?oc=5",
+   "date": "2026-12-05T23:48:00.000Z"
+  },
   {
    "title": "12월 4일 (금) 뉴스룸 다시보기",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oVDMtb2Nvc0lFNkZaY0xmMkVHOEczTWJqRkNnbkJWc1JhZHhhR2hDY2tmcUg4eWlMeXk4Z0UzampjeHJ4dzJpQnQyQW4wSV9UelE?oc=5",
@@ -13,9 +48,19 @@
    "date": "2026-12-05T18:37:48.000Z"
   },
   {
+   "title": "지붕 날아가고 가건물 떨어지고...제주 강풍 피해 잇따라",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sNmtGY0ZHbHhnRjM4eFY3M1FuRXh3LTVHTklVaEw2dHRLYVN2Zm41WXNfUVZva3FjeVA1cThVS2hOU2Z0S2JVZzFYV0JHM2dnRGVWcQ?oc=5",
+   "date": "2026-12-05T14:09:00.000Z"
+  },
+  {
    "title": "\"오빠 해봐\" 정청래·하정우, 교육단체가 고발…\"아동인권 침해\"",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnd3Uxbk03VFpDY1JjYTVhRDItUUd5b3JwXzNxa0NnVkpVVHZKejAwTFZpcUx3ZjR0cFpURUJqQzlZNzB2NTFVT1ZTekFtN3lGY2Z0cHNhSkl4Z2ZNZ09RVTdfdVAtZjF3Y2c?oc=5",
    "date": "2026-12-05T13:48:13.000Z"
+  },
+  {
+   "title": "고려 배경 ‘신의 구슬’ 오늘(5일) 첫방…블록버스터 사극 서막",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VbFdhTVM5MU1IbHVrVUVWVk9DcldNR0EyWjBhZUJDZEF0WWN4RmZSQk5sMklHN0JOc0tfeGFjbF82N1EtYTZWUEd6UzJBMjBhaFQ2WA?oc=5",
+   "date": "2026-12-05T13:29:00.000Z"
   },
   {
    "title": "‘라이어’ 유연석 사망 진실 밝혀진다 \"서현진과 마지막 충돌\"",
@@ -93,6 +138,11 @@
    "date": "2026-12-05T10:05:00.000Z"
   },
   {
+   "title": "‘놀면 뭐하니?’ 95 서울가요제 예선곡 음원 공개…전액 기부",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5waVRPYmJiS3BnbG83Qlppb0NVbTNaaFlURHF3c2RJNVAxQ2xYc1I3VnFqbkdrbGtEWk9sbHZDUG1mNDZGV0NieDhOOEQ3OXBCaW9DZg?oc=5",
+   "date": "2026-12-05T10:00:00.000Z"
+  },
+  {
    "title": "'AI가 뚫을라' 암호 보안 공포…비트코인 '5만 달러' 붕괴",
    "link": "https://news.jtbc.co.kr/article/NB12331534",
    "date": "2026-12-05T09:49:13.000Z"
@@ -101,56 +151,6 @@
    "title": "젠슨 황 감싸다 역풍…공화당서도 '트럼프 탄핵' 가능성",
    "link": "https://news.jtbc.co.kr/article/NB12331520",
    "date": "2026-12-05T09:44:49.000Z"
-  },
-  {
-   "title": "트럼프 입에서 또 나온 한국…이번엔 \"300% 관세\" 압박",
-   "link": "https://news.jtbc.co.kr/article/NB12331525",
-   "date": "2026-12-05T09:40:21.000Z"
-  },
-  {
-   "title": "‘눈 온다더니’ 웬 장대비…12월 요란한 겨울 호우, 왜",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54dkpDTUJIekJKSkp0WTk5SDlMamluNzhlWE01TEQxaExXTUstWVlGVjVqZ3djTzlvUExZV1p4Ni1xSldMUkM3LTR1a3JuQ2Q1UFZhUQ?oc=5",
-   "date": "2026-12-05T09:36:00.000Z"
-  },
-  {
-   "title": "아침&",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yMkRWOEdNcDlucnFJdHJUOXgxU2swWnZ0ZkFFSHB2RXlGTllwa1NJVmVJeWZZaHhmTjdkRTBjaHVVSTZPSXNlRw?oc=5",
-   "date": "2026-12-05T08:56:58.000Z"
-  },
-  {
-   "title": "결혼 앞둔 남자친구 흉기로 살해…30대 여성 경찰에 붙잡혀",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TZnRpQV85WTFiSlJkdTdvZUhzSkxTX01SaWFtaEZDTVlzYzBHR1dibFlZdl9tYXIydlNWclQzOGhxT0dQQVNEc0NzZlRJUkM2R2JpTw?oc=5",
-   "date": "2026-12-05T08:29:41.000Z"
-  },
-  {
-   "title": "트럼프 \"한국도 관세로 미국 괴롭혀…미국에 공장 안 지으면 최대 300% 관세\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sM3lMSUM0LTBMaTR1MnUzNTk2STloS0NoZ290aEVUSUk3bENiWDJ4eGcwZkkxUHprUFVETTVncG5qZnJGYzF5SC1KNTR4ODFfZzBabQ?oc=5",
-   "date": "2026-12-05T07:47:00.000Z"
-  },
-  {
-   "title": "특집 JTBC 뉴스룸",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DVmttTjRqQk9udGtrR291YnZFaWloa2RCcnhmclpxQ055UHl6WmpfYzhPdzEzMWsxb2lFQ0lmX1g4aHdRTFpCWA?oc=5",
-   "date": "2026-12-05T07:19:32.000Z"
-  },
-  {
-   "title": "트럼프, 김정은과 회동 의지 재차 밝혀…\"조만간 만날 것\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oRnVIUC1XUElUelhlSXk0ZEdNVEV5bUNSMHpmYi1fVEtXXzQ2dDhKZ0d1WU0yMXJTNWMydk5BWmZ1czEwcGgtajRMMnlZSjFQLVhOag?oc=5",
-   "date": "2026-12-05T06:50:00.000Z"
-  },
-  {
-   "title": "[밀착카메라] ‘계엄군 위치 기록이 없다’…공익제보 후 인생이 망가졌다",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xYkVDT1J5SVZnTFJTa3cyaXNibG9qZE9mOGk5bVdKRHotQXZMYXV2REo1anI1ZWYwNWtkOGFicG5kTkMxdHNOMC1hdmRJczJJdUE?oc=5",
-   "date": "2026-12-05T06:42:49.000Z"
-  },
-  {
-   "title": "이재명 대통령 \"극과 극은 통한다\"…극좌·극우 사익연합에 ‘일침’",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zcUtwbTR4LXcycURLaXd3M2dXY2VBVFdUMTNINHczYTc0cndiUzVmYTVsNTNuQ0xlTGhmWHc4b0FtNnNkWGowMU04WFgzYTBRZWRWYw?oc=5",
-   "date": "2026-12-05T06:36:00.000Z"
-  },
-  {
-   "title": "젠슨 황 \"내가 먼저 접근\"…중국 호텔서도 앨리스 황과 만나 엔비디아 정보 노출 가능성",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzbzBCd21qbjhUTkpNN0NpejlNYkQwNzFNUkN2b2NBeDFWVzh0V09iMWFjZ3FPdXE4VTRPXzZCbGNjQ3RkelVxUVMyMzU2T3dWT2lmUw?oc=5",
-   "date": "2026-12-05T06:24:00.000Z"
   }
  ]
 }
