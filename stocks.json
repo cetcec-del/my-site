@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-15T17:48:59.680Z",
- "kospi": -2.36,
- "kosdaq": 0.86,
+ "updatedAt": "2026-12-16T10:42:43.043Z",
+ "kospi": 0.59,
+ "kosdaq": -1.08,
  "source": {
   "kospi": "naver-polling",
   "kosdaq": "naver-polling"
