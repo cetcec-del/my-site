@@ -1,21 +1,91 @@
 {
- "updatedAt": "2026-12-19T08:06:19.243Z",
+ "updatedAt": "2026-12-19T14:05:41.632Z",
  "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
   {
+   "title": "\"내가 뜨면 경찰서 초토화\" 보문동 자영업자 ‘킬러’ 유튜버 논란",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWFoMTJyTko0cHE2RDAySmxhWm1SbVJjLUxjbWVHUnN3OTVyeG8tQmoxVjljeXgyQVR2bE00SmNOOGx2S0oyYjZDVkxHNEJWTHpqUVhaNng4ZkpXNk9zbU1MZENhaDU0SFZDb1Y4UC04WjRkSE94cGxGNkI4czJTVkJkN2U1cDA?oc=5",
+   "date": "2026-12-19T13:05:17.000Z"
+  },
+  {
+   "title": "오산 원룸서 비닐 속 30대 남성 시신 나와…직장동료가 신고",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xMVZvcE1wbjM3Z3N6dF9FbHN2c0JWSlN5Z3k2NXh4c3NtdnY1QlNJbDVDVzJYOE41S1pGejRtQzhDUm5sMUNJX0h2MjFHaTQ1ZmttRHUybUV4N3c1SUR5cmJsbWlNQUk1UUE?oc=5",
+   "date": "2026-12-19T12:45:49.000Z"
+  },
+  {
+   "title": "'유령 회사'로 위장해 접근…바이낸스 노린 북한 해킹 조직",
+   "link": "https://news.jtbc.co.kr/article/NB12333839",
+   "date": "2026-12-19T10:57:54.000Z"
+  },
+  {
+   "title": "휴대전화에 초소형 카메라까지…연세대 편입시험 부정행위 적발",
+   "link": "https://news.jtbc.co.kr/article/NB12333858",
+   "date": "2026-12-19T10:57:02.000Z"
+  },
+  {
+   "title": "\"한은도 예외 없다\" 강경…노조 \"이전 안 된다\" 연일 반발",
+   "link": "https://news.jtbc.co.kr/article/NB12333847",
+   "date": "2026-12-19T10:47:37.000Z"
+  },
+  {
+   "title": "'탄핵 강경파' 향한 당내 쓴소리…호남 민심은 \"단합해야\"",
+   "link": "https://news.jtbc.co.kr/article/NB12333848",
+   "date": "2026-12-19T10:38:50.000Z"
+  },
+  {
+   "title": "주요 대학 잇따라 학생총회…'탄핵 반대' 목소리 커진다",
+   "link": "https://news.jtbc.co.kr/article/NB12333849",
+   "date": "2026-12-19T10:28:27.000Z"
+  },
+  {
+   "title": "[인터뷰] \"안보 현안 확답 기대했지만…트럼프는 무역 적자에 집중\"",
+   "link": "https://news.jtbc.co.kr/article/NB12333835",
+   "date": "2026-12-19T10:19:29.000Z"
+  },
+  {
+   "title": "야당 반대에 청문보고서 불발…이 대통령, 두 장관 임명 강행",
+   "link": "https://news.jtbc.co.kr/article/NB12333850",
+   "date": "2026-12-19T10:01:44.000Z"
+  },
+  {
+   "title": "이 대통령 앞에서 '레임덕' 거론하자…\"아직 인기 많다\"",
+   "link": "https://news.jtbc.co.kr/article/NB12333857",
+   "date": "2026-12-19T09:49:11.000Z"
+  },
+  {
+   "title": "EU \"틱톡은 24시간 슬롯머신\"…2조 7천억 역대급 과징금",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iQy1wWU42NHBRT2xraXJlbjVoTDJSX0hvS1NFbi13Y3lEdndyVVpwdk42Qk1aNlhDWDVISDBscmo5dlA1eHdURVlXbHg5SVU0WmlJ?oc=5",
+   "date": "2026-12-19T09:38:50.000Z"
+  },
+  {
+   "title": "빚 40억 ‘진실 공방’…이상민 ‘2차 입장문’ 발표",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yNkJoelhDb2gzYU03TE5NMW9rQ05zaGMwV2JEVDVQRU9oVlpXeWtpaTN2ZjBpd1NUaWZmTFZ4WmJFY0ptRDJ2X21HNGtuZHVUQ0ww?oc=5",
+   "date": "2026-12-19T08:45:40.000Z"
+  },
+  {
+   "title": "외교부 \"긴급구호대, 네팔 위어댐·파워하우스 인근 수색\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BU2toNnZ6WGVyaGFzUzhKN2Z0czQtOUhibFVLU01pck5kTjdZU1VCMU4tejJDRTVKZFNWeXdMR1RUZ2pUUnlwQ185dU0zWnR5TkpWTlE1MkpjM284M3NJU1cwR2txSkJ6dEE?oc=5",
+   "date": "2026-12-19T08:24:15.000Z"
+  },
+  {
+   "title": "이화여대도 학생총회 소집 요건 충족…성대·중대 서명 운동 시작",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44bTlHM3FaM0pieERSNGRadU5FMndiX2hldDJpYWxmbXZSQzlRbFhNSmdrMk9oMlV0ZjRLUnBua2hPeGlmbVJzeU1DVnVMMUgzdFBPbA?oc=5",
+   "date": "2026-12-19T08:23:00.000Z"
+  },
+  {
+   "title": "방탄소년단, ‘美지하철 폭행 사망’ 재키량 추모 \"무분별한 폭력 안 돼\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QVjNLOS1wX29IUU1xcFFjbTM1bU90b3E0SWZBdHg0TDc5TkhQWVNWcHlNUUozMi03bFEya2RLN2M3RmNvazdmXy1JZzFWZHVCY1lmVA?oc=5",
+   "date": "2026-12-19T07:10:00.000Z"
+  },
+  {
+   "title": "음식점서 침 뱉고 담배까지 핀 중국인 손님",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wLTdqZThXYzZmR09rYWJrTEstcXVlSGFYN2JhMHMxcmY0WnA0bFVxNC13OHZWVUdiNGllaDl0dVpDQ09weXVnS0pxRkZrTzdaSXN0QkdDb3FYTzJtSWsyNzNLbFdzQ2Np?oc=5",
+   "date": "2026-12-19T06:52:16.000Z"
+  },
+  {
    "title": "외신 \"트럼프, 무역협상에 주한미군 철수 카드\"…북미회담 성사에도 의문",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Hc3VobGVQcTdMelZNOXFucjZfX2pmMUp5RXFWSTJLdGNlMUlBc2hGMjhZTFM4VkJ0ZHE1dWZsVnRiSVJkQVNQSzh4d3ZyV081R3o4Nw?oc=5",
-   "date": "2026-12-19T06:34:00.000Z"
-  },
-  {
-   "title": "\"브레이크 작동 안 해\"…‘버스 돌진’ 공개된 블랙박스엔",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlekRLay1qcTNmdjZQMmFSWHBWelZ0OXVFNGhQYldzTVpQdWRjRUQycU9rLW16M0VXanBBS053WXZXUGVYTHBvdUtHemZZWjFNM1E?oc=5",
-   "date": "2026-12-19T06:32:19.000Z"
-  },
-  {
-   "title": "이 대통령, 트럼프에 황금빛 골프채 선물…김혜경 여사는 멜라니아에 봉황 비녀",
-   "link": "https://news.jtbc.co.kr/article/NB12333828",
-   "date": "2026-12-19T05:59:51.000Z"
+   "date": "2026-12-19T06:51:37.000Z"
   },
   {
    "title": "김혜경 여사 황제골프?…\"앞뒤 팀 예정대로 경기, 식사도 특혜 없어\"",
@@ -23,9 +93,9 @@
    "date": "2026-12-19T05:38:16.000Z"
   },
   {
-   "title": "여당 법사위원 \"국민 설득·숙의 부족했다\" 자성론…'강경파'에 쓴소리도",
-   "link": "https://news.jtbc.co.kr/article/NB12333826",
-   "date": "2026-12-19T05:32:42.000Z"
+   "title": "여당 법사위원 \"국민 설득·숙의 부족했다\" 자성론…‘강경파’에 쓴소리도",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KLUJGWHNzLW1QcjJHS1lrVmpUTjZWRXRnYl9zQm1wOU5IRlJIUE9OWHlSZENXYmJUMldGZTFib1FveDBCRFdWN1VoN0F2TWVzUGxuNQ?oc=5",
+   "date": "2026-12-19T05:32:00.000Z"
   },
   {
    "title": "‘북한군 발파’ JTBC 취재, 이달의 영상기자상",
@@ -33,14 +103,29 @@
    "date": "2026-12-19T04:15:39.000Z"
   },
   {
+   "title": "리센느 원이, 건강 빨간불 \"감기·발열 증세로 팬사인회 불참\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JM2NwZk5RX1hkOGVHQzdjdFBKT2V2Z1NONHBMR1E5bmpzRW94M290OUM3LUFLZE1IYzg5VFlHOF9icnpIelEyZEJSZVloSWd0ZVpsQQ?oc=5",
+   "date": "2026-12-19T03:51:00.000Z"
+  },
+  {
    "title": "JTBC",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01alJpNnQ3cWFBTGVMWElkMkp2VnhoODVsSWNucHVpR01CQkN2WVdWbWMzS0FrVWkwS2F2bEd3bjVPTGdUYVhmWXpPaU9GbnhBTVpoUg?oc=5",
    "date": "2026-12-19T03:39:39.000Z"
   },
   {
+   "title": "이 대통령, 트럼프에 북미대화 당부…트럼프, 북과 대화의지 확인",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56dy1ySjZTS0wwUGFkeTdiTDhHbjh5ckgzNVRVZFNsNTZXdlU3UkpvRkREQlBEMktvZk1GR2s2YldKdjRkWV9aa0laOWlacWQyVVBZaw?oc=5",
+   "date": "2026-12-19T03:15:00.000Z"
+  },
+  {
    "title": "버스 앞 한판 승부...목 밀치며 ‘퍽퍽퍽’ 도로 한복판 몸싸움",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkMVVpdjQ4X1lLbFotdEhwRW9yd3VpTzFfc1Q5THRnRHUzdEFYeVRTSXhlc09jRGxGWHZBTXNhc05yckdsajNOY280OUtaMVk3UkcxVzNfNzRNQkZwNXptU3BROXBGcTRq?oc=5",
    "date": "2026-12-19T01:57:16.000Z"
+  },
+  {
+   "title": "SF9, 일본 스페셜 에디션 발매",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sSmJURTZwaFZVb3g1M1o2RVp0VEdieGtlZXFURWVrX0pqZ0ZOVDVNRVRHb1daV1hTdTVuSWZhUm1IOHhYR1R6eUZ2TklxQW5QVXFoVQ?oc=5",
+   "date": "2026-12-19T00:24:00.000Z"
   },
   {
    "title": "\"감히 내 딸을?\"…‘탈의실 몰카’ 일본 남성 단숨에 제압한 아버지",
@@ -60,97 +145,12 @@
   {
    "title": "트럼프 \"한국에 군사적으로 퍼주기…시정되지 않으면 미군 떠날 수도\"",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpZWNoYVk2Qk02bUlaWU1CMFp6WU9HeHY0NUhJMmd6eTd1ZlB3a1AzdDhzMUxxTUREWkZkUWhYM1huRF80UGJ5WjNkaU1lbW1TRFB1MQ?oc=5",
-   "date": "2026-12-18T22:33:00.000Z"
+   "date": "2026-12-18T22:45:37.000Z"
   },
   {
    "title": "\"김정은과 내년 회담\" 밝힌 트럼프, 이 대통령에 불쑥… [현장영상]",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOczBpRjYxaXk3X3FFbW94dGtYc1QtdnRwN01ucV9aMl84dmwyLVlKZkk5X0NHMmppSS04VTB3NHVwanNJT1NTNFVJSVRxWkJYVnZGZg?oc=5",
    "date": "2026-12-18T22:23:00.000Z"
-  },
-  {
-   "title": "이 대통령 \"미국 협조로 한국 경제·안보 안정…트럼프 위대한 리더십으로 미국 경제 살아나\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTbEVEWm82NHBSRVhISTJ0Sk1UcG52LVp4bktEWTZGZHZYaVVkM3BoX2dIbExJS2hIalJBT1dTaUNyNnZyd2lGU0xQZ3FhT09mUGFLUA?oc=5",
-   "date": "2026-12-18T22:03:00.000Z"
-  },
-  {
-   "title": "가게 앞 보조배터리 ‘쏙’ 뽑아간 남성…인형 ‘픽’ 쓰러져",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sT3h4OHp3aGk5eTdZRWJldzRoOFFvbUJaZnZ0NTRGWngzWktMQjNZbW5Nb0tGQ0JHd0FpSmJCN3VLci1MdGUyU2JrVl9vTkFtcWplaXBuckxZTEY3My1mOFhIdjVWaHNXQmc?oc=5",
-   "date": "2026-12-18T21:00:00.000Z"
-  },
-  {
-   "title": "JTBC 보도로 알려진 ‘법카 내역’…홍명보 \"자료 가지고 왔다\" [현장영상]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XaU5ld0tWNFRlOEV6aUtKTnhUQXF0YmtEUWFRZHAzbmZIS3p0Qk1NZUhjcjZUREtyM2QtMG9KUVVQanFTOHV5bXhoUk5LN0FwbVEzT0tWczFHb2FKSThQaHdReTRMZHZw?oc=5",
-   "date": "2026-12-18T20:55:30.000Z"
-  },
-  {
-   "title": "[단독] 성북구 여중생 살해범 \"찜질방 말고 에어비앤비로\"…숙소 지목해 예약 부탁",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PY2JjUi1OTzlTa1VZWEVUYXNWaVJVTktFdVBuQ1dJdElfWjEtZ3lvZGtaOVFRdE5VRzZON3VzbGxUaHp2X1ItNDJLVE95d01iSTZGSWFoZ2V5bkFtamJKNk5NaFJlcUxU?oc=5",
-   "date": "2026-12-18T18:52:01.000Z"
-  },
-  {
-   "title": "한성숙 총리 \"철도 통합 후 첫 명절…안전 빈틈 없도록 관리\" 당부",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BanEtZjluQktJa2JPdVBNLW5fU2pnY09ybU52MWp1V1FTNi1YdnFLLU9VZE5mM21fRklGeWhITHR2ekZLNzBHaGVYZjZFd3BtUzBjVzVHdWZpLTNDdTlpWHNTaC1TaWFjNFE?oc=5",
-   "date": "2026-12-18T18:19:12.000Z"
-  },
-  {
-   "title": "[날씨] 전국에 ‘많은 비’…중부 최대 150㎜ 이상",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83TTBtWTRGRmEzOFlTaTh5NUhUazRPU3U1cFNsNjZ5eW9QcWo2bjdhcnhEMlo3UHFFY29uVW1LMVNua1dvQzVDVmVwdlVCbVVheThVV3psai10WW42NUJfNVRGaFBaUHNPd1E?oc=5",
-   "date": "2026-12-18T17:37:38.000Z"
-  },
-  {
-   "title": "[단독] 김건희 특검, 민간인 비선 1호기 탑승 ‘이원모 부인’ 소환…나토 순방 의혹 관련",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWVBTeHpqcXRDSWNqOXFNclNTMWJPOVA4VVIwX2ppSFdOZUE1TzBVWHQyb29qbFRlTUtFb1RyMll6NVVoTFROYmNRR2huY2hmMjF3QVBoNnhPOWZUTDMteUV3d3NzRmcx?oc=5",
-   "date": "2026-12-18T16:36:02.000Z"
-  },
-  {
-   "title": "류화영, 라미란·김숙 소속사와 전속계약",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1md0VnT3ZMallFbEpteUozTUhVTTc1NVZyTXBPUlRzcDg4cWFraHZEeGlWMjlnanZnTVE3OHlCTkdZbTdJSnNOUFFsX21yNXp3YV9xN0VrWVpWRk5RSVpZaGViaGJhdVRqR2c?oc=5",
-   "date": "2026-12-18T16:08:00.000Z"
-  },
-  {
-   "title": "지구촌 이상 기후",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjZ0RubUJaSThmRmdEazhqdzhqYmxWMjNlc0U0SHFxOHFZYXdXT0phckZoWkhmT0VRN2dyMnNuYmg3VmZ4b1U3VG5yUGdzMThYUlBZ?oc=5",
-   "date": "2026-12-18T13:55:16.000Z"
-  },
-  {
-   "title": "‘당게’ 다시 꺼낸 장동혁, 왜?",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0Rk1EWHFDOUJwT19jOVFtZ3BSRHFac3lmdXdLQlBnNTNYX1BDY3pYaVZvdFNSOU5YdmRuS095XzBNRXJxek9fNDVwd2lhRExsQjNJ?oc=5",
-   "date": "2026-12-18T13:44:51.000Z"
-  },
-  {
-   "title": "경희대·시립대·외대 총학생회, 대법원장 탄핵소추 공동 대응 추진",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0Y0djbUs4akJLc1preEFOVUlHRmdUZlpOLXpINXNyUlJvNWsxbE1XQXpwZ2x4SnJvcFhEbzNhYnA2VlhOTUdmUEtOalBXVkN1ZWhzVw?oc=5",
-   "date": "2026-12-18T12:22:00.000Z"
-  },
-  {
-   "title": "고려대 이어 서울대도 학생총회 열린다…서울대 로스쿨도 탄핵 규탄 성명",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lMlAyZ2pwNExxd0c1RmRQRnZtMzJOOTlwQ3k5ajc3UlZ2SGVncDJWTG93bVBfY3d3SEhIeC1kVmpDN1oxNlc0YkhvYWVTQW5qazBJNg?oc=5",
-   "date": "2026-12-18T11:27:21.000Z"
-  },
-  {
-   "title": "모레노의 분명한 한마디 \"주장은 쏘니…인위적 세대교체 없다\"",
-   "link": "https://news.jtbc.co.kr/article/NB12333767",
-   "date": "2026-12-18T11:23:41.000Z"
-  },
-  {
-   "title": "우승 상금 5억원…역대급 ‘대국민 창업 오디션’ 열린다",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CNGNpVFpvVUJJdktRUXBSYkxSSFpFclFyMG03cHVubUJRb2tlRW9kZW5KNzZnVkZTRjlCYW1XVEswQzlJN0Ziem8yTkQ1ZEJydHpvSw?oc=5",
-   "date": "2026-12-18T11:22:00.000Z"
-  },
-  {
-   "title": "[단독] 쓴 적 없는 차용증, 빚까지…나도 모르는 소송이 진행됐다",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FSzFCRDFfNmxIVjF1Y3hnYjRvSG1BZW1NTDlUZVlham1oVVVGVlNZbUxkUEpRbi1oMk9XX3dKYkF6VWQ5WWl6VkNULW1sOVhPbXdFUw?oc=5",
-   "date": "2026-12-18T11:15:52.000Z"
-  },
-  {
-   "title": "오마이걸 효정, 뮤지컬 ‘식스 더 뮤지컬’ 첫공 성료",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40XzBTM05lTFFDLS1aTXdnWS1UU3lhOUFUcGdvT0dmRXowSGtZalk5bHFTWEF6TUNPTHZfcHB2YjFSam50ZGJYUmVPNUxlLXdHM1ZtWQ?oc=5",
-   "date": "2026-12-18T11:15:00.000Z"
-  },
-  {
-   "title": "주우재 가수 데뷔…10CM·이무진·선우정아 지원사격",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56SjlDS2RvRXlRdFRYakxUdTItRHVqekQ3TlVHbWxXQ08wS05BMW43TmVQOUxtLWl0UmtGbEhvcWt3bWxxVWxqR21HczU1TFg3TkEtSQ?oc=5",
-   "date": "2026-12-18T11:12:00.000Z"
   }
  ]
 }
