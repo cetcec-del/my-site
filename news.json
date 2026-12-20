@@ -1,7 +1,27 @@
 {
- "updatedAt": "2026-12-20T19:39:26.321Z",
+ "updatedAt": "2026-12-20T22:52:34.804Z",
  "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
+  {
+   "title": "'조희대 탄핵논의' 본격화…헌재, 오늘 재판관 회의",
+   "link": "https://news.jtbc.co.kr/article/NB12333948",
+   "date": "2026-12-20T22:45:29.000Z"
+  },
+  {
+   "title": "트럼프 \"부정선거 보고서 완성\"…참패한 중간선거 조작설 명분 만드나",
+   "link": "https://news.jtbc.co.kr/article/NB12333939",
+   "date": "2026-12-20T21:38:25.000Z"
+  },
+  {
+   "title": "피원하모니, ‘유니크’ 컴백 앞두고 세 번째 월드투어 마침표",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aQXRoMDgtWHI1aG9EcEFRa2pTYUhINUZEZE9XNkpPUjRDUE1BSzhMNDhMTTZjb214b1labWJxZW5qUVV2NHJ2VVZvcGF6TUNXZERYN1MyNHIwYzQ0N29NRE0yd3FKeG5valE?oc=5",
+   "date": "2026-12-20T19:29:44.000Z"
+  },
+  {
+   "title": "민주당 경기지사 경선 ‘5파전’…19일 JTBC 합동토론회서 맞대결",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NelgyWnRKSE12Z1EtTzJBel9VcGZjd2NhNVNzMDQ3ODh4TWR5d2pSMWxXVEhKNHA2QWxVbVZmdUlTdkFQUjBMTGlfU09YclJxSDlFNmYwcUFFUXZNZVYyWEF0QXBXVVJmT1E?oc=5",
+   "date": "2026-12-20T19:17:20.000Z"
+  },
   {
    "title": "미국 10년물 국채 금리 5% 돌파…2023년 10월 이후 처음",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ia3R3emZDUUx2aXVWR05Wd2VjblBwaWVFN3Zad1hCcGFZVHkyeHAwWnl5NW0wRXBwdjEzN3lRNzZ1UmMwVlRGSUNlR1V2aXkwdWFSNExIMFVza2o4UXRUWjJZYXVWYmhCdEE?oc=5",
@@ -46,6 +66,11 @@
    "title": "조수미, 또 일냈다...아시아 예술인 최초, 마리아 칼라스 특별상 수상",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JeVlINXJMQWF1Wlh5bUczS2JyY0NBUWFfV3B4d2VCS0RhQXR0dkp3Q1hWLV84S3lPRy1SVXpsX21sck0tMEJnbExidW51dm5UMEpEbFZSczZvdEIzajV5ZG5yS0pkZ01v?oc=5",
    "date": "2026-12-20T14:25:16.000Z"
+  },
+  {
+   "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 '상생고용추진단' 구성",
+   "link": "https://news.jtbc.co.kr/article/NB12333934",
+   "date": "2026-12-20T14:18:07.000Z"
   },
   {
    "title": "아이들, ‘톰보이’ 뮤직비디오 4억뷰 돌파",
@@ -123,34 +148,9 @@
    "date": "2026-12-20T10:22:15.000Z"
   },
   {
-   "title": "서울은 맑은데 강원엔 함박눈…남쪽 저기압이 몰고 온 추위",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YT1hTNXRGbjJ2eEdleFZmaGx6OVFFUjJPNnIzdkpHMFdENHU1VUJvbmpZRklmYy1jNXNiYTBURkhTVnpIMldLQXBJaTlTMkNsR2xLSw?oc=5",
-   "date": "2026-12-20T10:14:00.000Z"
-  },
-  {
    "title": "‘아시아계 차별’ 겪었던 BTS…재키 량 추모하며 연대",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pZ1RHT1k5U1N2M2hxWjl0aHY1TVNZZ0MtT0E0ZzhHTGJTNzlIcGlUQm1FU3FjWG9LRDZRWWNCMmIxeWJJal9CbWRKRG15T2VkaXZjcw?oc=5",
    "date": "2026-12-20T10:14:00.000Z"
-  },
-  {
-   "title": "돌연 중국서 ‘듄3’ 시사회 줄취소…문제 된 인터뷰 발언은",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83SDdqMGNCZ1cyMlFIRHZwYVZZLVhhQWRrVzFka1lkRnZ0RzJxWXJtdDlzZnNmeW9NRExPeHdtNTAtNEl4NGtBRnZTcl9pemtLbEJ2dQ?oc=5",
-   "date": "2026-12-20T10:08:00.000Z"
-  },
-  {
-   "title": "호르무즈 해협 불바다…이란 \"유조선 4척 폭발\"",
-   "link": "https://news.jtbc.co.kr/article/NB12333915",
-   "date": "2026-12-20T10:07:20.000Z"
-  },
-  {
-   "title": "한 마을 폐허로 만든 폭발…배후엔 러시아? 의혹 증폭",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wcXBPSDNud2lYTDJTd0xWWDNvNU1WOVNiTjM2Y05JZi10cF9qckttLVlRN29sUlNvQUx3aHpXZFZ5U3EyaEpGc1RKUTNOTjJMa3Fadw?oc=5",
-   "date": "2026-12-20T10:05:00.000Z"
-  },
-  {
-   "title": "이 대통령 \"전라도에 퍼줄려는 게 아니라 공평하게 각 지방에 이전\"",
-   "link": "https://news.jtbc.co.kr/article/NB12333926",
-   "date": "2026-12-20T10:03:55.000Z"
   }
  ]
 }
