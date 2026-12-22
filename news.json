@@ -1,7 +1,52 @@
 {
- "updatedAt": "2026-12-22T14:57:48.885Z",
+ "updatedAt": "2026-12-22T20:46:11.910Z",
  "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
+  {
+   "title": "분야별 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmSWVNTTJpWTdRME9JT2dGZWZBaXpkOVVqM0R4XzFGWHdFZ1RlZ1dpalZrUnFwWjJtbWtWZmh1NWpUUF9oVXdV?oc=5",
+   "date": "2026-12-22T19:58:49.000Z"
+  },
+  {
+   "title": "[앵커 한마디] ‘4만 달러’ 시대에 부끄러운 뉴스들",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWXlsRy1LRmJub1pwM1NDU2xQa3F4ajcxZDlpN0FlT3RaekZObjRoUFRwRkxOZ0o1d09RSTI1NEQyMkc1QUpwZkVKYTJGalMxeW0wUzNYQzRNRHJLV0NuZU85bFhrNkVlTEE?oc=5",
+   "date": "2026-12-22T18:09:42.000Z"
+  },
+  {
+   "title": "트럼프 ‘러브콜’에도…북한 김정은, 해군대학 등 함경남도 지역 시찰",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjYTRWVS1nb3JTcjh2clhnZ2o4em9wOWtCQ3NzZ1p1bzlfWThON25YSGRSbmF0TTRBVENVVUVlOTlLLUxuTWlHT0poYzFrTUwtTXVTbHB4YWdYWDI5c0FiM2tVa01TcDdqbUE?oc=5",
+   "date": "2026-12-22T17:59:08.000Z"
+  },
+  {
+   "title": "JTBC ‘성접대 의혹’ 보도에…일본축구협회, 심판 4명 조사",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZHBsSFJWLWtqSTd2YlQwZW5xNE1uaDBqT0IxMlN5TGlxZUM3cjM5M3otaVdxT19HUHdYbTNTX0J2cUVSSC01ZWdiRFlCYmw1RnZibThsbkc1ZThpdVNla2luZkdwQ05PdWQweGdRbU4xcGhHV1pj?oc=5",
+   "date": "2026-12-22T16:48:34.000Z"
+  },
+  {
+   "title": "서울대·서강대·경희대·단국대도 ‘조희대 탄핵 규탄’ 결의안 가결…이화여대 학생총회 성사",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vekt2YjFoNEQ5QV9weVdsV1JnVTNQMEFfcGNzaElRNndjaEZPZ3JiUUFna1lLclFJejRCc2dXdGpjWjFWOE9wSDdMdkRWLXFZdEN2ZA?oc=5",
+   "date": "2026-12-22T15:34:00.000Z"
+  },
+  {
+   "title": "[JTBC 여론조사] 서울·대구시장 접전…부산 북갑도 ‘팽팽’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00bnhyTl9HS0VaZTZ5UHB1aTMzbjkwYW9kdHU3WTdyWTNSSVhndEtnREtDLUk2d0JBVVkxYUlrWXZsNWVnMHhaTWlQMnhyVWNoemc?oc=5",
+   "date": "2026-12-22T15:01:17.000Z"
+  },
+  {
+   "title": "[속보] 기상청 \"충남 서천 동쪽서 규모 3.6 지진 발생\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4OHFhRV80Qkl2bk9wZFV0cFpiRFB4dEhkYnFrcWdDc0VHU3JCWWlKajJraVBTNTN1dnlYeUw0Z1FDbEo1NmNOdnlKWWlDempfYlVqOXZ3LU1kUENSNDN3LWRmTkRUaUZFWHc?oc=5",
+   "date": "2026-12-22T15:01:00.000Z"
+  },
+  {
+   "title": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51cjhiNlo4X1pTMHRhWFVYTU1vWnFwTThRYU9uT2JkX3AwRWhlZENhNmV2c2pOMEJIc2RWZ1VINDZvdlQ4SVZvZC1BZ3NvOEhIMmR3ZA?oc=5",
+   "date": "2026-12-22T15:01:00.000Z"
+  },
+  {
+   "title": "일본, 1인당 GDP 3년 만에 한국 추월…불과 6달러 차이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tQmt4aDFGZFNMeXYyYnBhcTVvNnlLQlBJdTU5cDlkazlNU1luajNjWEkwYXBYaDQwNXhPTk1DdWV0ZlNZaGxEeHZ1dzcyM1JEd1NkbQ?oc=5",
+   "date": "2026-12-22T14:16:00.000Z"
+  },
   {
    "title": "[단독] \"동의하에?\" 묻자, 업주 ‘끄덕’…‘부실 수사’ 경찰엔 경고 처분",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5enVFanpsZWU4ZXhNQ3VPby1EbXBLWXphSmQyNUZ3NEZiRUNTSkpVTFc4d25EODNnazVRSjByQ0FDU2FFd1Ezck5SWnU2cDBfWGVKcmp0RXZMREdtNU83Ql9UcWFtNE04N1E?oc=5",
@@ -13,11 +58,6 @@
    "date": "2026-12-22T13:39:05.000Z"
   },
   {
-   "title": "분야별 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmSWVNTTJpWTdRME9JT2dGZWZBaXpkOVVqM0R4XzFGWHdFZ1RlZ1dpalZrUnFwWjJtbWtWZmh1NWpUUF9oVXdV?oc=5",
-   "date": "2026-12-22T12:59:42.000Z"
-  },
-  {
    "title": "[속보]서강대 학생총회 성사 10년 만…대법원장 탄핵 규탄 논의",
    "link": "https://news.jtbc.co.kr/article/NB12334358",
    "date": "2026-12-22T12:45:53.000Z"
@@ -26,11 +66,6 @@
    "title": "[오늘, 이 장면] 네이마르가 풋살장을 뒤집어 놓았습니다",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxM2Q3MDhUZUpKNVpUb1lqeFFWdkZHNGZmdEVTai1qV05YM1FoNTJnV3FiU0dOY0ZrWXN5dlhPdEpOckptczVHRTFVMXV3WkZqaENHeA?oc=5",
    "date": "2026-12-22T12:02:00.000Z"
-  },
-  {
-   "title": "‘59억 짜리’ 오타니 홈런공 쟁탈전…결국 3명이 나눈다",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MaXEyTE5rVE9KWkY2aUlqbWVKWlNFdEIxWVcwLVZlOWpLcjNYX2JUanBwbGtJRF9iU29QdWttMmxXSXhoT0dCc2M4YmRBd1ZYaWVDeg?oc=5",
-   "date": "2026-12-22T11:59:00.000Z"
   },
   {
    "title": "[비하인드 뉴스] \"장동혁 물러나면 나도 사퇴\" 김태호에…\"너 뭐 돼?\"",
@@ -53,17 +88,12 @@
    "date": "2026-12-22T11:49:20.000Z"
   },
   {
-   "title": "노노남매 버티자 '비자금 기소 포기'…중수청에 넘긴다",
+   "title": "노재헌·노소영 남매 버티자 '기소 포기'…중수청에 넘긴다",
    "link": "https://news.jtbc.co.kr/article/NB12334329",
    "date": "2026-12-22T11:29:44.000Z"
   },
   {
-   "title": "[속보] 서울대 학생총회 개의…조희대 탄핵소추 규탄 논의",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBka0ktT2Y1TkJwalhBeURvU2V3dUNTbGN4OXpzQ3ZSY2pnUktESTRLdk1xS0p6TDk0alVzU0hoVy1ENnZIREJ5UHV2eXZUQlhpMzREag?oc=5",
-   "date": "2026-12-22T11:25:59.000Z"
-  },
-  {
-   "title": "일자리 239만개, 빚 탕감…정부가 꺼낸 '민생 대책'",
+   "title": "일자리 239만개, 빚 탕감…정부가 꺼낸 '민생 대전환'",
    "link": "https://news.jtbc.co.kr/article/NB12334304",
    "date": "2026-12-22T11:24:40.000Z"
   },
@@ -73,9 +103,29 @@
    "date": "2026-12-22T11:22:44.000Z"
   },
   {
+   "title": "폐점 또 폐점…자영업 40년 \"이렇게 안 되는 건 처음\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMzJ5Tmw0QUtMT2NOSTFqOFJNMEVxQ1dmV1k5YXRQTkxEbGNFdHJpeWRxemF6c2sxNUc2NGdnelJ5TlVUcU9wMGh1WnpXV0tQNE9RRw?oc=5",
+   "date": "2026-12-22T11:17:00.000Z"
+  },
+  {
+   "title": "\"대학생 만나겠다\" 자세 낮췄지만…여당 내부서도 ‘탄핵 철회론’ 주장",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0Y0N6aVRmZmpjbzNJRk5zSk5PdHg0YU1Mamp5dG9KeEhUbkdpWFlDb1BiaDVCc3U1ZDk3c3NGMElrbHloUmlJbkgwS2pvRm1Wck5GMg?oc=5",
+   "date": "2026-12-22T10:53:54.000Z"
+  },
+  {
    "title": "[단독] 캄보디아 모집책, 교민 손에 붙잡혀…\"자수\" 안 통했다",
    "link": "https://news.jtbc.co.kr/article/NB12334307",
    "date": "2026-12-22T10:47:14.000Z"
+  },
+  {
+   "title": "‘캄보디아 박왕열’ 끌려왔다…‘30일 섬멸 작전’ 무더기 송환",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vOHlLNjFuWGF2T0JEbDRKeVowRU1fb2NCWmFQb1JwVWJNeG4zUEd5Zkx3Q2tDTHRjaHZGS3l1NjQ0aFMtVlNxSDBsd2NGbWxWakUtRQ?oc=5",
+   "date": "2026-12-22T10:45:00.000Z"
+  },
+  {
+   "title": "‘331대 0 가결’ 트럼프 망신…거부권 쓰나 한국도 촉각",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VaXdTcE9qdGF6YWVCeHBJdDhoQ1lGaDhHaVM1WHQta0dZd3R2RThTVEd3eVg2MGstUERmZkx1cnlSUlNEandYWFBXT0VIUmNUdUxJXw?oc=5",
+   "date": "2026-12-22T10:37:00.000Z"
   },
   {
    "title": "트럼프 '만남' 자신한 내년에도…김정은 \"핵 강화\" 이어간다",
@@ -93,64 +143,14 @@
    "date": "2026-12-22T10:21:32.000Z"
   },
   {
+   "title": "‘키세스 비닐’ 두르고 밤샘 토론…연대·중앙대·부산대 잇따라 \"탄핵 규탄\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WRmNOV1BST0VBWXB2OTA5LUZ3WEtQSnRFRUFmbUdyTmtMYU82RnFsd0t4bFFtVE5WeUcwY2hrazFmTWp6WGwxdS11RXVtR2NnSDlOWg?oc=5",
+   "date": "2026-12-22T09:59:00.000Z"
+  },
+  {
    "title": "‘서울대·서강대·이대’ 동시다발 총회…학생들 뭉쳐 \"총궐기\"",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5STTdRRWljNURIRWRNTzJXUERDb2lEdk1RTE03X2kySDVoemJ2YWRlYnZkUE1kb3pwcjJDV210Y3RkXy1pMmpFT3JSRDk4RkRuSHljUQ?oc=5",
    "date": "2026-12-22T09:52:00.000Z"
-  },
-  {
-   "title": "내일 오후8시 신촌-여의도 ‘대법원장 탄핵규탄’ 대학생 행진",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1OWMtU0dCTkpsaEFFcXZIZFVUVkNPM1BsbU1QSUM3TkNKVmc4c2ZYcy1KN2J3dHVOT1dmZDIxdkNmTW5Ga3BsZWFxSDRnUlpPLWY5Mw?oc=5",
-   "date": "2026-12-22T08:31:26.000Z"
-  },
-  {
-   "title": "\"이혼이나 당하고\" 발언에 소송 냈지만…이승환, 윤서인에 패소",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45YVpqY3VyTXU4ZUNmUlh1S29oOE9zbGx4a1lqNmZuTEFhLVd0bWF6NlBKUVEwMHJaWlB6aGZxWUxDejZFa1JPeDBYX2htQXRFQ3FCRw?oc=5",
-   "date": "2026-12-22T08:00:00.000Z"
-  },
-  {
-   "title": "[단독] 김건희 특검, 민간인 비선 1호기 탑승 ‘이원모 부인’ 소환…나토 순방 의혹 관련",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlWVBTeHpqcXRDSWNqOXFNclNTMWJPOVA4VVIwX2ppSFdOZUE1TzBVWHQyb29qbFRlTUtFb1RyMll6NVVoTFROYmNRR2huY2hmMjF3QVBoNnhPOWZUTDMteUV3d3NzRmcx?oc=5",
-   "date": "2026-12-22T07:51:46.000Z"
-  },
-  {
-   "title": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yMVVWd0FOeWVrT0VPLWVTMzdRZmRfcHRDcEg5dHN2REhIekFmSmZwSnExNnZQbmM1SWdJUTM5ZVp1bTRNYlNDY1owSXU0a2kxVk51WA?oc=5",
-   "date": "2026-12-22T07:14:00.000Z"
-  },
-  {
-   "title": "이 대통령 \"전월세 씨 마르지 않아, 늘어나고 있어\"…홍지선 국토부 장관 답변은?",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1U20xRlBqRDMydlpSWkVpLWk2VDNRSFM1eUFTOWFuRmw0Y19NeE5oWmhCZEJaWnlFeENTUjJxUHltTDJnNVpDLVRUQW1KdEU4TzA4ZQ?oc=5",
-   "date": "2026-12-22T07:08:00.000Z"
-  },
-  {
-   "title": "정점식, 취임 후 첫 필리버스터 나섰다…\"대법원장 탄핵 규탄\"",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50QUx0Z3N6bFdTRzhzSURTWUYxT2pubzBtenUyU1RyQXFqM2dadFM2YUZERV9ING1zdUpjWXRPemFwbE1wQk9fMmhCcW0yUzZ2bExvNQ?oc=5",
-   "date": "2026-12-22T06:09:00.000Z"
-  },
-  {
-   "title": "경찰 도착 전 소주 들이켠 30대 남성...‘김호중 방지법’ 적용됐다",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tYkRJY2xVbU1mVERsZ1F1MTlEWTBHdy1DcnB3bkJaaUFSR21ZRFlxMTl2NlFFeENtMlB5T2FnTXZVdGQwNFhKLU1TZWoxOVJYOHRB?oc=5",
-   "date": "2026-12-22T06:08:14.000Z"
-  },
-  {
-   "title": "김민석 \"강릉 보선 결과로 재신임 묻겠다\" 했는데…지지율 민주 25.9%, 국힘 62.6%",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JYUd4bHEyd2k4QzlqSVhsaEItS01EaC12ZDFPbV84UERpeno0Q3VKaHVJUlQwYXdlZklyOHBvU2Uyb3JzMWc2aHpIU2FWa3hxMGJheg?oc=5",
-   "date": "2026-12-22T05:58:00.000Z"
-  },
-  {
-   "title": "[단독] 특검 \"천정궁이 생활 근거지, 보석 조건 위반 명백\"…한학자, 병원서 잠만 자고 다음날 아침 이탈",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRnNLWEZfakhZYzlReTF3bGFGMG9LeVYtUkJPNFNiSkdEcGtmaE0yeGtCSUVvNHNjUTBxeHZhVTA3MXZLWjlEZm80Y1drWUgxcEx2UEU5c05Jam5WX2VZSzBJUDZTbW5yZktxWVp6M1U3cGY5LWZubEFmS0dNc1EtLS1jOWJyVFE?oc=5",
-   "date": "2026-12-22T05:53:02.000Z"
-  },
-  {
-   "title": "친일행적·허위공적 등 확인된 독립유공자 24명 정부포상 취소",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MaWZUMmNuR0xUb0ZIRl84aEl1SWFtc3A2c1M1dHJFQThud0NUeGpuLVJJTDZSWlhvYVhVNEY1X01JdW1qWXdTamJMajRMOFg2M3gyeg?oc=5",
-   "date": "2026-12-22T05:17:00.000Z"
-  },
-  {
-   "title": "[단독]이언주 \"조희대 탄핵소추 철회\"...민주당 의총서 첫 주장",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzY0xiT0FaWEt1WDR0VEd4TTE5ZE42d2NCTFprWURpUW1tcUpOaFUxNDVkTk40d0hXdm1maWIxQkVFbXNxWDR1WlRmY1V5Z2Z5enhpeQ?oc=5",
-   "date": "2026-12-22T05:01:00.000Z"
   }
  ]
 }
