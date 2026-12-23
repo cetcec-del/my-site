@@ -1,56 +1,156 @@
 {
- "updatedAt": "2026-12-23T06:40:14.098Z",
- "source": "JTBC 이슈피드",
+ "updatedAt": "2026-12-23T14:24:23.110Z",
+ "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
   {
-   "title": "하헌기 \"2030 보수화? 민주당이 보수\"…당내에서도 \"극우화 'ㄱ'자도 꺼내지 마라\"",
-   "link": "https://news.jtbc.co.kr/article/NB12334466",
-   "date": "2026-12-23T05:37:00.000Z"
+   "title": "[앵커 한마디] ‘4만 달러’ 시대에 부끄러운 뉴스들",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWXlsRy1LRmJub1pwM1NDU2xQa3F4ajcxZDlpN0FlT3RaekZObjRoUFRwRkxOZ0o1d09RSTI1NEQyMkc1QUpwZkVKYTJGalMxeW0wUzNYQzRNRHJLV0NuZU85bFhrNkVlTEE?oc=5",
+   "date": "2026-12-23T13:05:19.000Z"
   },
   {
-   "title": "3개월 빈 공적임대주택, 소득·자산 안 따지고 무주택자에 공급",
-   "link": "https://news.jtbc.co.kr/article/NB12334464",
-   "date": "2026-12-23T05:19:15.000Z"
+   "title": "[속보] 국회 앞 탄핵규탄 대학생집회, 별다른 충돌 없이 종료",
+   "link": "https://news.jtbc.co.kr/article/NB12334563",
+   "date": "2026-12-23T12:47:12.000Z"
   },
   {
-   "title": "정부, 서민금융 지원에 '달러처럼 원화 찍는 것' 검토…한국은행 '난색'",
-   "link": "https://news.jtbc.co.kr/article/NB12334463",
-   "date": "2026-12-23T05:18:51.000Z"
+   "title": "[속보]‘조희대 탄핵규탄 행진’ 대학생들, 한강 건너 여의도 도착",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HNEJKcTB4WW96TTU0UEhNREtza0sxZmNpbndVV0ZNRnFpYjJtZHUtdGpwX0ZHdEJIcjhWU3dWczNYOENZVjNsLVhnS0FFZVlpcjdNZ1hwbnhkNXY2S0lYNDlPSE1pbFM1dkE?oc=5",
+   "date": "2026-12-23T12:47:00.000Z"
   },
   {
-   "title": "로봇 400대가 24시간 설거지만…5분마다 경험 공유 '집단 학습'",
-   "link": "https://news.jtbc.co.kr/article/NB12334449",
-   "date": "2026-12-23T02:37:12.000Z"
+   "title": "‘헌법재판관 미임명’ 한덕수 1심 징역 3년…‘언론사 단전·단수’ 허석곤 무죄",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kOTVvSW1DUE4yRjVva0ZzS19MYmxna1o4MFllNXhDQTVjMmlSUTNkeVJHNUZrZnp6TmxjSlBzMG84OHNoWE8yTTJ3d2xPNnotNndJcWVRNzFjcy1PM0lUVksxQVhkVjc3SVE?oc=5",
+   "date": "2026-12-23T12:13:57.000Z"
   },
   {
-   "title": "최민희 징계 반발한 친청계 “최고위서 마지막 인사도 못해, 쫓기듯이 징계 밀어붙였다” ...“다음은 정청래인가”",
-   "link": "https://news.jtbc.co.kr/article/NB12334440",
-   "date": "2026-12-23T02:08:29.000Z"
+   "title": "대법원 확정판결에 \"위헌\"…헌재, 재판소원 첫 인용",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11bjJNQllfc20yQzFjeW5xSUMwWWRTOHNTdVg3V19FQXh2aExRQ1dMQlM3R1FtNkM1WURPVFpKTGY3a1IxQUJ5VmZMVGIxRER2eG1NZg?oc=5",
+   "date": "2026-12-23T11:48:00.000Z"
   },
   {
-   "title": "장동혁 만난 원로들 \"그 꼬라지대로 두고 진짜 신당 만들어야 하나\"…별도 '범야권 연대' 예고",
-   "link": "https://news.jtbc.co.kr/article/NB12334438",
-   "date": "2026-12-23T02:02:23.000Z"
+   "title": "[속보]민주, 대학생 집회에 \"위임받은 권력 무게 다시 새겨\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90SnVNb1hNdDl2LVZyNkVQYWxjeGRlTldlWlV1MEdsU3NmMmI5TW1BSHFaNldoNmgzXzN3c1I0bkVpZ1E4TVVjVVBrS3d6YjJvRWkwc1czN2Q5ZTg5UVowRkc2S1EyX2hCTEE?oc=5",
+   "date": "2026-12-23T11:48:00.000Z"
   },
   {
-   "title": "북한, 일본 '안보 3문서' 개정에 “열도가 통째로 우리 과녁” 위협",
-   "link": "https://news.jtbc.co.kr/article/NB12334435",
-   "date": "2026-12-23T01:57:15.000Z"
+   "title": "‘역주행 돌풍’ 베스티 무대 ‘깜짝 등장’한 전현무",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04N2tPTnExZG9mX0VLbWN1TVNjN2dNTlgtUlRHWTNqcUZvMXl3cnRsWWdRc2dVcUMyaHFETklTSmdkekRJRzN6bW0tQzFxa2dvY2tV?oc=5",
+   "date": "2026-12-23T11:27:49.000Z"
   },
   {
-   "title": "한국은행, 세종으로…산은·수은·기은 '3대 국책은행' 서울 잔류",
-   "link": "https://news.jtbc.co.kr/article/NB12334425",
-   "date": "2026-12-23T01:06:05.000Z"
+   "title": "'이란전' 출구 못 찾는 트럼프…공화당마저 \"전쟁 반대\"",
+   "link": "https://news.jtbc.co.kr/article/NB12334521",
+   "date": "2026-12-23T11:18:58.000Z"
   },
   {
-   "title": "수능 날 금속 탐지 '삐빅' 울리자 \"피어싱인데\" 이렇게 속였다…구속영장 신청",
-   "link": "https://news.jtbc.co.kr/article/NB12334422",
-   "date": "2026-12-23T00:52:00.000Z"
+   "title": "'대통령 정보까지' 국가기밀 수두룩…'민간 AI' 굳이 왜?",
+   "link": "https://news.jtbc.co.kr/article/NB12334510",
+   "date": "2026-12-23T11:12:16.000Z"
   },
   {
-   "title": "'외교 승리' 자랑한 트럼프에…그린란드 총리 \"납치까지 대비\" [소셜픽]",
-   "link": "https://news.jtbc.co.kr/article/NB12334391",
-   "date": "2026-12-22T23:19:31.000Z"
+   "title": "[속보]‘조희대 탄핵규탄’ 대학생들 5천명…신촌서 국회로 행진",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vbWt5TzhoeXJPdEV4S1hqYWJtTmxxY2tFSHhkZGRvVnA5VjN5VGRzUFU5VEpVQ0xqdzRvUlVjLVFzeWNfMnJNOUw2ckdJbnFVWUZqTQ?oc=5",
+   "date": "2026-12-23T11:09:00.000Z"
+  },
+  {
+   "title": "이 대통령 \"부동산 불법투기 대응 강화\"…대책회의 주재",
+   "link": "https://news.jtbc.co.kr/article/NB12334557",
+   "date": "2026-12-23T10:57:31.000Z"
+  },
+  {
+   "title": "[단독] 조작기소특검, 민간 AI에 ‘200만쪽 수사기록’ 넘긴다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YX3BnVnRrc002TUJIaUJwYUdTTGJ4c0tfLUMzbmpScWFhdGhEYkpkQ24tUmhZMENWNTU4RmhXUVE0eWFJX0hRaGZSNi1QOHdHYi0zRA?oc=5",
+   "date": "2026-12-23T10:51:00.000Z"
+  },
+  {
+   "title": "174곳 '대이동' 마무리 수순…'공공기관 지도' 펼쳐보니",
+   "link": "https://news.jtbc.co.kr/article/NB12334509",
+   "date": "2026-12-23T10:44:12.000Z"
+  },
+  {
+   "title": "\"이 정도일 줄은\" 민주당 자성론 속 겸허한 자세로",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wOGd4WHZ5MDV2QXc5UTVzaTF4ZEVsRFEzdXdaV1BaVlVSTEhtRVRmR09hNHNPRHN0WlA1NGpaX21JUkhSeEV2dndOaTVhN3BIdC00eA?oc=5",
+   "date": "2026-12-23T10:26:26.000Z"
+  },
+  {
+   "title": "\"5년짜리 정부가\" 전면전 선포…한은 이어 ‘줄투쟁’ 예고",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhOUFMRU5vak05TmtQV1ZPcUxHcGpmTTVNZzRJLUZzdjAtMjFFVmFPc0YzWE1FZnFLR0xOSkFZNUg5dEM1OHpmTEdiN21KYm9DRUN3Rg?oc=5",
+   "date": "2026-12-23T10:23:00.000Z"
+  },
+  {
+   "title": "국힘 원로 \"신당 만들어야\"…'마이웨이' 장동혁에 쓴소리",
+   "link": "https://news.jtbc.co.kr/article/NB12334544",
+   "date": "2026-12-23T10:18:09.000Z"
+  },
+  {
+   "title": "대학생들 신촌 집결 \"국회로\"…\"대법원장 옹호 아냐\" 목소리",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OcmpiSmJMcDF0VFdnc2wzMWExYnZOQTc0cDJUYmhSNlpNT3NueXVxRllCajBkNkozZC1td2I2ZXlZWnMwOEJFRVFEeGo5UU9VT2tSVA?oc=5",
+   "date": "2026-12-23T09:48:00.000Z"
+  },
+  {
+   "title": "선관위특검 수사기간 30일 연장요청…내년 2월3일까지",
+   "link": "https://news.jtbc.co.kr/article/NB12334555",
+   "date": "2026-12-23T09:44:06.000Z"
+  },
+  {
+   "title": "[맞수토론] ‘벽 느낀’ 국힘 원로들…꿋꿋한 장동혁, 믿는 건 역시",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yN3dzYzRhT2FkdXVxN3VfZXdWZXNEQ1BNdmxxemFYNHNEY3F3SXFYV1Nva3JGQlNycV9nbnc4WHhXSHdVdFJVbFBfbjdkQktKandPVw?oc=5",
+   "date": "2026-12-23T09:35:00.000Z"
+  },
+  {
+   "title": "JTBC",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xZjMwcGRBUzV6OV9tVmlnSDhNWTZnQ0o5dUJ5NnMxZ2NuOVRfU1l2U0VZc2R6QkdIdWpobER4VmVZUlZkYkg1cA?oc=5",
+   "date": "2026-12-23T09:23:28.000Z"
+  },
+  {
+   "title": "[맞수토론] '오늘의 대학생들' 움직임…\"철회가 답?\" 민주당 진퇴양난",
+   "link": "https://news.jtbc.co.kr/article/NB12334486",
+   "date": "2026-12-23T09:05:12.000Z"
+  },
+  {
+   "title": "[맞수토론] ‘되돌릴 수 없다’ 한은 세종행…내년 하반기부터 진행",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91RFlhcGREbkkzd3FlZ05oNjFrZHhHRF9vMG51dS1SUDRCQjk2U2FsejB4U1J3SDFVSVo5LU9zbi1iNnpIblRJOTBhcEhXYXh0d3BNb3Jadi1jN1lWbUhOejJtZHQzRW5jdkE?oc=5",
+   "date": "2026-12-23T08:53:00.000Z"
+  },
+  {
+   "title": "조희대 정년까지 6개월도 안 남았다…교수·연구자 500여 명 \"퇴임 전 파면해야\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wazd6X0tIT1ZVanBublNVbEVGRENwUTdJb0tyZ2VRQVhZR2FGNmU1VjZ6QlI4aVNtM1JTTm9zalF6VG5xaVNieXNvemQzamlKUWlnTEJ1YXpUNGNSWGcta1ZOZzFiRzUzUnc?oc=5",
+   "date": "2026-12-23T08:39:00.000Z"
+  },
+  {
+   "title": "“유승민 딸 다시 심사하라”…인천대 학생들, 임용 재심의 촉구",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14VTduLWFDMTRSQS1oUHA0ZUs3UENsdkNWM3h0RUllX1VrM3ZzampKbE82dTdGTDVMeUxmQk1OekFKTE01WjBOc2RmeFZKOXBnVzJCOA?oc=5",
+   "date": "2026-12-23T08:32:03.000Z"
+  },
+  {
+   "title": "JTBC ‘성접대 의혹’ 보도에…일본축구협회, 심판 4명 조사",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12ZHBsSFJWLWtqSTd2YlQwZW5xNE1uaDBqT0IxMlN5TGlxZUM3cjM5M3otaVdxT19HUHdYbTNTX0J2cUVSSC01ZWdiRFlCYmw1RnZibThsbkc1ZThpdVNla2luZkdwQ05PdWQweGdRbU4xcGhHV1pj?oc=5",
+   "date": "2026-12-23T08:23:41.000Z"
+  },
+  {
+   "title": "[여객선 세월호 침몰 사고] 4월23일 JTBC 뉴스특보",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zVTZFbmpGdnVQRDMwRGFCUkVfek1Bd2I4RURNdzdwaGxicW5DbS1iSVBlR05PaTNNSEhfb1hvcHFZS2NhdENlb0tTSzFuZjJkVFE?oc=5",
+   "date": "2026-12-23T08:21:17.000Z"
+  },
+  {
+   "title": "외교부 영사안전콜센터 해킹, 210명 정보 유출…임웅순 \"대비책 마련\" 지시",
+   "link": "https://news.jtbc.co.kr/article/NB12334525",
+   "date": "2026-12-23T08:11:57.000Z"
+  },
+  {
+   "title": "병사에게 ‘하트’ 선물 받은 이 대통령…\"건강하게 복무 잘하라\" 격려",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JOGQ5TTgxOW01U2hYUjhDZHMxVnh5T1lNX25MUkxaRU1wOWZXNVp4UUtQTVpkMUJVSWRmYVNnanhuaE41VURqTTZ4c052eDRDdWRxcw?oc=5",
+   "date": "2026-12-23T07:43:00.000Z"
+  },
+  {
+   "title": "[단독] 조작기소 특검, 민간AI에 수사기록 200만쪽 분석 맡긴다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1dkplaUowWFp3V1FPZUpGbFVoY2lxc1J4bkpQREk2UUVwb1BrcU5uVU5sVlpZSjVxS1VKSGZEd2EtQmx2cFoycS04UjMyVERFSTFMXw?oc=5",
+   "date": "2026-12-23T07:01:54.000Z"
+  },
+  {
+   "title": "헌법재판소, ‘재판소원’ 첫 인용…대법 판결 무효화했다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzbEJCUDJ6dlZrS1IyYV9WTy1BUk8wNTdheEJjV0g0Y2N1ZFl2T3E4cjE5UGJlQ0lqelFtSTJlXzV5T0dvOW5fV2MtZVN6TDVfOWI3eg?oc=5",
+   "date": "2026-12-23T06:29:00.000Z"
   }
  ]
 }
