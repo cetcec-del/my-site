@@ -1,7 +1,17 @@
 {
- "updatedAt": "2026-12-26T16:37:13.916Z",
+ "updatedAt": "2026-12-26T20:28:15.603Z",
  "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
+  {
+   "title": "‘킬미나우’ 10년만 연극 복귀 전익령 \"많은 것 배운 시간\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5faEd5X1VPQkxHVG5TYmd6U3BXaWVwVmNJQktncXZwLXZlR01xcEVKSGZDa1J1QXI0VVJQMHhwelphbk1nSThFVU9lR083N2VRZmszQTJxMi1JZTdZdUJ6R1lybVdfMWJwYVE?oc=5",
+   "date": "2026-12-26T18:13:23.000Z"
+  },
+  {
+   "title": "[신곡리뷰] 솔비, 제2의 ‘페스티벌’ 연상케한 ‘홀리데이’",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iS3U4dEVlX29ZVWdRNURsRkZjTFF2d19aTlhHYjFTa1l0R2FaNDE0ajVsT0hvUW11LXdsSGVmN2w1VTRjbXR5VmtNcEx0YmF5SWZjX0d1TDJkdHFZRkJKMk00LUdFWnVX?oc=5",
+   "date": "2026-12-26T17:12:18.000Z"
+  },
   {
    "title": "‘5·18 왜곡’ 현수막 허용 논란…JTBC 보도에 행안부 장관 전수점검 지시",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01NHlOQnM2R3hnalY2eldqLUZ6dXhtc2VvLXZHYkYtT0s3Ni1mVUlNY2hIc1RkcXRKVWV1dVFfTjFQYUhlOHNuOFFhQ3lxOHJiODFNTA?oc=5",
@@ -88,21 +98,6 @@
    "date": "2026-12-26T09:23:59.000Z"
   },
   {
-   "title": "사건반장",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSUG0wU3lDNjZZVURwbG9vQnFOOXVWOXhIVjZRZGE4bzc2bTZ1RVZ5eVFDVGhNQXdhUnJhTHV1RWdXcUdleG5KNw?oc=5",
-   "date": "2026-12-26T08:38:02.000Z"
-  },
-  {
-   "title": "배달기사인 척 자연스럽게 음식 훔쳐가…불경기 신종 사기",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iNXJLUUNkZkpwSlE0ZTJoRndPczZzdzk0VENJQjBHZXlLLVN3RGtwZ2wtSWRMVzNvdzY5N3ZuSXBnaV94Rm5TYS15Yy1VaGpSN1ZsMW5ZczZWSUV3emlaQ0VySVFiY3RLbkE?oc=5",
-   "date": "2026-12-26T07:29:46.000Z"
-  },
-  {
-   "title": "‘킬미나우’ 10년만 연극 복귀 전익령 \"많은 것 배운 시간\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5faEd5X1VPQkxHVG5TYmd6U3BXaWVwVmNJQktncXZwLXZlR01xcEVKSGZDa1J1QXI0VVJQMHhwelphbk1nSThFVU9lR083N2VRZmszQTJxMi1JZTdZdUJ6R1lybVdfMWJwYVE?oc=5",
-   "date": "2026-12-26T07:28:27.000Z"
-  },
-  {
    "title": "이 대통령, 국힘에 \"한은 춘천 이전은 되고 세종 이전은 왜 안 되나\"",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56VmFmNzFPYlBFZEw2dGN2VGxGRFVLak9vam1MMGhKdzB2cWhQSUlqYTFIUVJiZTItTGJEd2x2bG9aUXViLVVvdlpGS0FDY1VrM25pcw?oc=5",
    "date": "2026-12-26T07:00:00.000Z"
@@ -151,6 +146,11 @@
    "title": "이 대통령 \"핵추진잠수함 이미 건조절차 시작...미국서 핵연료 도입 협의 중\"",
    "link": "https://news.jtbc.co.kr/article/NB12334910",
    "date": "2026-12-26T03:12:03.000Z"
+  },
+  {
+   "title": "주말에도 학생총회…중고생 400여 명 교복 행진 예고",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JM3RsZzEwc1d6N1JoRUxPNEdZdzBKeExqZHBBZFIxVkZkSVlPNnFiNUFvZlplMmlDWnRQZ243bUJNeFJBYnVweUdCdUJoQzc0em5YMQ?oc=5",
+   "date": "2026-12-26T03:09:00.000Z"
   }
  ]
 }
