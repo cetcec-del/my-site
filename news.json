@@ -1,11 +1,51 @@
 {
- "updatedAt": "2026-12-30T14:01:33.956Z",
- "source": "JTBC 이슈피드",
+ "updatedAt": "2026-12-30T23:31:55.071Z",
+ "source": "JTBC 이슈피드 + 구글뉴스(JTBC)",
  "items": [
   {
-   "title": "김정은 지지에 화답한 러시아 \"북한과 관계발전 매우 중요\"",
-   "link": "https://news.jtbc.co.kr/article/NB12335590",
-   "date": "2026-12-30T12:41:44.000Z"
+   "title": "트럼프와 관계는 열어두고…미국 쏘아붙인 김정은",
+   "link": "https://news.jtbc.co.kr/article/NB12335615",
+   "date": "2026-12-30T22:54:36.000Z"
+  },
+  {
+   "title": "공습  꼬인 쿠바 협상…푸틴까지 끼어들었다",
+   "link": "https://news.jtbc.co.kr/article/NB12335608",
+   "date": "2026-12-30T22:47:34.000Z"
+  },
+  {
+   "title": "1회 충전으로 1469km 달렸다...현대차 ‘넥쏘’ 기네스 세계기록 경신",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85ZWNPTjNFS2pmMldNNHN0a29BVXYyVkdPSGE1dVZjYnNXQ3BRXzhBdlpCUExwb0xvejhpbzVRZV9OZVJlZGU2a2FvaHlUNGxwTUV0aTVnazc0TTJGWDZGelp5eTY0SXp3QUE?oc=5",
+   "date": "2026-12-30T21:44:10.000Z"
+  },
+  {
+   "title": "당정, 가상자산 과세 유예 결론 못 내…\"조금 더 점검\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtNGEzRXhIZU9GM21vZkRmUU41dDFpaWNLMVRGaWx5Rjd0MGJYb0x6U3RIM1E3c0gxd3RmZGFuWk5DMHR2SDRhMmFTRWRuNER4Mkl3U3p0c1VyQ3B2QVFCaEhodDJOMFJyMUE?oc=5",
+   "date": "2026-12-30T20:46:36.000Z"
+  },
+  {
+   "title": "JTBC",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlWElheXAxVWhaZG95aWxyTUhhMDJQWDlwQjd2RmdlcFhxLTBOMFpzcUctTnY5Z2VFcF9WQnM2TFRsX05wb29lcG1jTlU4RHdjS25BXw?oc=5",
+   "date": "2026-12-30T20:11:51.000Z"
+  },
+  {
+   "title": "이 시각 뉴스룸",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSTW5oaXk3MTJwNEMxQVVSMHBqWGF3ZGJXcjlGQ211cTVrNFJUYVd2VnhsbUtNTU04UG5mRGFfMWs5eGVHZGk4Uw?oc=5",
+   "date": "2026-12-30T12:10:44.000Z"
+  },
+  {
+   "title": "JTBC ‘한학자 보석 취소 연속보도’ 이달의 방송기자상",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mWTJvSS1BOTE1VzlsQXY0NG5FbnBjSWpseUhGek44X2FjOXl5SlBkVm5NWXpIbnc1c1JTN0lqeVlXMDA2OHNnRTdvaGxyRjV0VUE?oc=5",
+   "date": "2026-12-30T11:48:41.000Z"
+  },
+  {
+   "title": "추워서 안 되겠다…포항 호미곶 해맞이축전 ‘전면 취소’",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qQ2c4Mzljd0VoU2gzdVk0d0Y0bFg3SjFCVTg1WGt0azdFTEhSZ3E0cU1uTUhkOWdjRXJaN2s1UmpwYlNzRDdKRnRucVR6WHhlWGVR?oc=5",
+   "date": "2026-12-30T11:41:49.000Z"
+  },
+  {
+   "title": "카메룬서 열린 프랑스 래퍼 콘서트장에 관객 몰려 ‘최소 21명’ 압사",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05WE95TzhkdkNpLWdiTkZsUW1wVWQ0WURQNVlKRVNfeWpnVnNqdF9FZ25IcS1yS1hCdFdWbXl5cWV5T0dmWThJVjBQOWM5ZkZWUmRN?oc=5",
+   "date": "2026-12-30T11:41:49.000Z"
   },
   {
    "title": "'한숨 푹푹' 상담원 괴롭히던 AI 비서 전화, 끊어도 된다",
@@ -33,6 +73,16 @@
    "date": "2026-12-30T11:03:01.000Z"
   },
   {
+   "title": "[단독] ‘차가 이상하다’ 싶을 땐 \"페달에서 발부터 떼라\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5NnZ3YmZGYzMwLVNRMVR0TzR4dkJ3OG5sWU5VOVhpWHVzRHlDdHV3alN6Vm9Bc1NhcHdzc1BBMVBfNkFpUmRkbktlazJvY1VzQWVYRg?oc=5",
+   "date": "2026-12-30T11:00:00.000Z"
+  },
+  {
+   "title": "[단독] ‘신차 의무’ 페달 오조작 방지 장치…사실상 무용지물?",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Ed0RPWDd2MGUzeXdXMi1DRW1pSmU4ckgtaUF3cmU3aEpZZUNBNUNsTlQ4eTZJMjN2bmExWjg1VzNoQzRkOTlLUWFVUEI0X0pRQWJXWg?oc=5",
+   "date": "2026-12-30T10:59:12.000Z"
+  },
+  {
    "title": "검찰총장 후보자에 이정현 지명…공석 1년 반 만",
    "link": "https://news.jtbc.co.kr/article/NB12335534",
    "date": "2026-12-30T10:49:46.000Z"
@@ -48,9 +98,59 @@
    "date": "2026-12-30T10:41:33.000Z"
   },
   {
-   "title": "하나은행 해킹?…해외법인서 14억원 '비정상 이체' 공시",
-   "link": "https://news.jtbc.co.kr/article/NB12335582",
-   "date": "2026-12-30T10:22:45.000Z"
+   "title": "트럼프 좋고 \"미국은 불량배\"…철저히 무시당한 한국, 왜?",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hNjBwZXVmTENILW5WRmx1UWFwSGFGQ29naU4tZ0otUHVKZlEwYmlfVGdDRmdEbHVSeG0wTXFqbkxTaUU5YktxWkhfTHlNTzQtMGZ0Yg?oc=5",
+   "date": "2026-12-30T10:25:00.000Z"
+  },
+  {
+   "title": "\"주식 싸게 사라\" 폭주하는 트럼프…내부 증언도 ‘충격적’",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5weVhLSllrXzQ4dHJOYUdieDhIVkY1Z2l2cW1GTldCeXBjMzFjdGllN1FqR3VRelpNblVvVVUydlFER0sydG4zRmNBTkU3Z01KYlZBdA?oc=5",
+   "date": "2026-12-30T10:11:00.000Z"
+  },
+  {
+   "title": "중·러·영·프까지 ‘미국 규탄’…그러든 말든 ‘우군’ 모았다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuVjZRLVJYYW1fXzZ2SUlkd25COS1rVGU5TjZaTTBvRC0xQUMyMThhMWhocWF5Y1daandwY1NoT0Zfa1VWWnRlRnRtMDdqanFRZndVUQ?oc=5",
+   "date": "2026-12-30T09:56:40.000Z"
+  },
+  {
+   "title": "[더in터뷰] ‘민주당 운동권들’ 향해 작심…박용진이 본 대학가 학생총회",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NOWFNV24xSWQ0WDhVMEowajRmMGdNWTIzSXdZR3MtUEgyb1VyaER2SUhPU1ZvcFV5azhwYmxJWEVKU053REhJV0RHVjEwQTRockJjZg?oc=5",
+   "date": "2026-12-30T09:50:00.000Z"
+  },
+  {
+   "title": "[오늘 한 컷] 2026년 하루하루가 당신 덕분에",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VQWpHM29ETW10b0ZSSUJUeE50RHJSOUFGbXM2cmpsUTcxVEJEenh6bUx0VVpTaEFZb04zbjRDbXpwT1M4RWlYUVphTUtLMGNkTFRNZg?oc=5",
+   "date": "2026-12-30T09:34:00.000Z"
+  },
+  {
+   "title": "‘정가네’ 류승룡 \"힘들어하면 송아지 장수가 위로도 해 줘\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PWHBjZlZVY1daMzNueVlQUlVuYWxxQnZycXRTd29zekFqbDlrVkdNSEZ4Wm0yNUJjWWxRcUV6LXBlbUk3Y0x2alhJUGVzU2dLSGFWSA?oc=5",
+   "date": "2026-12-30T09:34:00.000Z"
+  },
+  {
+   "title": "김민석, 친청계 윤리심판원 비판에 \"못 들은 척 넘어가는 것도 연말까지\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nUGdlNUdpdlZTN0gxZEVab0daZXlGZ0Q4dE5pOWlxNmNUZTFqalhFdWJXeUNzSjFFd2RfSmJWRWF0NW5ncEcxVjBJTXVQbU5PcXBPMQ?oc=5",
+   "date": "2026-12-30T08:57:00.000Z"
+  },
+  {
+   "title": "[단독] 2029년 의무화 ‘급발진 착각 방지장치’ 대형 사고 못 막는다…국과수 연구 결과 입수",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53RXZQNjhBNkVoOTRXeTlDMWRNcmJhR3JWN3NobW5RU0xteXlVcjh6OVdSYm9OQVhmd2J5VDhjRW1xT1lvUXN2MXB2ZjBXSnFCb180ZA?oc=5",
+   "date": "2026-12-30T08:55:00.000Z"
+  },
+  {
+   "title": "JTBC 인도산 ‘독성 참깨’ 의혹 보도에...aT \"국민께 심려 끼쳐 송구, 안전관리 강화\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rNjhSVmxtNTZvUjEybUthWEpUVFViWk9yY1Z4TU9jZ2VJMnhLaEFCTThvUkoyZWhUMjgwcjlYdzV6eE16LXYwai10bHA0Qm1FdnV5Yg?oc=5",
+   "date": "2026-12-30T08:46:30.000Z"
+  },
+  {
+   "title": "[피플] ‘배구 황제’서 ‘예능 황제’된 김연경, 연예대상 쥔 원동력은",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zTndxa0VmWFlrS1RlY1pFd3BReGJzZ3JuVkJhNXZuY2pVWlZoeTBCQURibXZkOHIyUU9RVEloQjE4aElWRmdWbmFzc28xRWotVlYwZg?oc=5",
+   "date": "2026-12-30T08:46:00.000Z"
+  },
+  {
+   "title": "미국 공항서 훈련하던 F-16 2대 충돌…뒤에 있던 전투기가 들이받아",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qNVpNWkhnZlNmanNyWmlkMEtKekRGRGk0bzdlck0xTFotbUVmX1RVUkZaR1FzeDB1cWdma3JvWkpOUDBQemk4VUw3a1J4NTlUcWJGTw?oc=5",
+   "date": "2026-12-30T08:41:00.000Z"
   }
  ]
 }
